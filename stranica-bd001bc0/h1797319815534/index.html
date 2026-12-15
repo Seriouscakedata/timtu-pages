@@ -187,6 +187,20 @@ h2{font-family:"Playfair Display";font-weight:400;font-size:15px;letter-spacing:
 .price .sum{font-family:"Playfair Display";font-weight:400;font-size:clamp(54px,15vw,76px);line-height:1;letter-spacing:.01em}
 .price .cur{font-family:"Playfair Display";font-size:12px;letter-spacing:.42em;padding-left:.42em;text-transform:uppercase;margin-top:14px}
 .price .inc{font-size:19px;font-style:italic;margin-top:12px;opacity:.85}
+.pay{margin:40px auto 0;max-width:300px;text-align:left}
+.pay label{display:block;margin-top:18px}
+.pay label span{display:block;font-family:"Playfair Display";font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;opacity:.55}
+.pay input,.pay select{width:100%;box-sizing:border-box;margin-top:4px;padding:6px 0 7px;border:0;border-bottom:1px solid rgba(0,0,0,.35);border-radius:0;background:transparent;
+ color:var(--ink);font-family:"EB Garamond";font-size:20px;outline:none;-webkit-appearance:none;appearance:none}
+.pay input:focus,.pay select:focus{border-bottom-color:var(--ink)}
+.pay input::placeholder{color:var(--ink);opacity:.35}
+.pay .qty select{background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 6px center/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) right 0 center/6px 6px no-repeat}
+.pay .total{text-align:center;font-style:italic;font-size:19px;margin-top:26px;opacity:.85}
+.pay .btn{display:block;width:100%;margin:16px 0 0;background:var(--ink);color:var(--paper);cursor:pointer}
+.pay .btn:hover,.pay .btn:active{background:transparent;color:var(--ink)}
+.pay .btn[disabled]{opacity:.6}
+.pay .via{text-align:center;font-size:14px;font-style:italic;opacity:.55;margin-top:10px}
+.pay .msg{text-align:center;font-size:19px;font-style:italic;line-height:1.35;padding:14px 0;border-top:1px solid rgba(0,0,0,.2);border-bottom:1px solid rgba(0,0,0,.2)}
 .book{font-size:14px;font-style:italic;letter-spacing:.04em;opacity:.6;margin-top:40px}
 .hosts{color:#e6d7bc;font-family:"Playfair Display";font-size:11px;letter-spacing:.3em;text-transform:uppercase;text-align:center;line-height:2.2}
 .hosts.top{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:1.1em;max-width:min(94vw,980px);margin:0 auto 5svh;padding:0 16px}
@@ -304,6 +318,15 @@ h2{font-family:"Playfair Display";font-weight:400;font-size:15px;letter-spacing:
   <div class="cur">гривень з особи</div>
   <div class="inc">винний або безалкогольний<br>супровід включено</div>
  </div>
+ <form class="pay" id="pay" method="post" action="https://hunt.thedinnersclub.com/pay">
+  <div class="msg" id="paymsg" hidden></div>
+  <label><span>Ім'я</span><input name="name" required minlength="2" maxlength="60" autocomplete="name"></label>
+  <label><span>Телефон</span><input name="phone" type="tel" required inputmode="tel" placeholder="+380" autocomplete="tel"></label>
+  <label class="qty"><span>Місць</span><select name="qty"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+  <div class="total" id="paytotal">до сплати 6 000 грн</div>
+  <button class="btn" type="submit">Оплатити участь</button>
+  <div class="via">безпечна оплата через plata by mono</div>
+ </form>
  <div class="book">Кількість місць обмежена</div>
 </section>
 
@@ -322,6 +345,17 @@ document.querySelectorAll('.sheet').forEach(sh=>[...sh.children].forEach((c,i)=>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 document.querySelectorAll('.mood .ph').forEach((p,k)=>{p.style.setProperty('--k',k%3);io.observe(p)});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// оплата: сумма по числу мест и ответ после возврата с mono
+(function(){
+ const f=document.getElementById('pay');if(!f)return;
+ const t=document.getElementById('paytotal'),m=document.getElementById('paymsg');
+ f.qty.addEventListener('change',()=>{t.textContent='до сплати '+(6000*f.qty.value).toLocaleString('uk-UA').replace(/\s/g,' ')+' грн'});
+ f.addEventListener('submit',()=>{const b=f.querySelector('button');setTimeout(()=>{b.disabled=true;b.textContent='Переходимо до оплати…'},0)});
+ const st=new URLSearchParams(location.search).get('pay');
+ const txt={ok:'Дякуємо! Чекаємо вас 9 січня о 16:00.',form:'Будь ласка, вкажіть ім\'я та телефон.',err:'Не вдалося відкрити оплату. Спробуйте ще раз за хвилину.'}[st];
+ if(txt){m.textContent=txt;m.hidden=false;if(st==='ok'){[...f.children].forEach(c=>{if(c!==m)c.hidden=true;c.style.display=c===m?'':'none'})}
+  const sh=document.getElementById('details');sh.classList.add('on');setTimeout(()=>sh.scrollIntoView({block:'center'}),400)}
+})();
 </script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
