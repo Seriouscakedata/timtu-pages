@@ -59,7 +59,7 @@ function frame(time){
  lenis.raf(time*1000);const t=time;F++;
  if(!used||mob()){Mt.x=.5+Math.sin(t*.45)*.26;Mt.y=.56+Math.sin(t*.7)*.12}M.x+=(Mt.x-M.x)*.07;M.y+=(Mt.y-M.y)*.07;
  const y=scrollY,vh=innerHeight;B.classList.toggle('top0',y<vh*.7);
- for(const g of geo){const k=Object.keys(el).find(k=>el[k]==g.el);if(!k||!seen(g))continue;const p=prog(g);
+ for(const g of geo){const k=Object.keys(el).find(k=>el[k]==g.el);if(!k||!seen(g))continue;const p=k=='house'?clamp((y-g.t)/(g.h-vh*1.6)):prog(g);
   if(k=='hero'){S.hero&&S.hero.draw(t,p,M,intro.v);q.hl.style.transform=`translate3d(${-p*30+(M.x-.5)*-1.6}vw,${p*14+Math.sin(t*1.3)*.25}vh,0) scale(${1+p*.35})`;q.hl.style.opacity=intro.v<1?'':1-ss(.45,.85,p);const o=1-ss(.05,.32,p);q.tag.style.opacity=o;q.ent.style.opacity=o;q.tag.style.visibility=q.ent.style.visibility=o<.02?'hidden':''}
   if(k=='house'){const pre=clamp((y+vh-g.t)/vh);S.house&&S.house.draw(t,p,M);q.sky.style.opacity=1-ss(.8,1,p);q.ht.style.opacity=ss(.3,1,pre)*(1-ss(.2,.42,p));q.ht.style.transform=`translate3d(${(M.x-.5)*-1.2}vw,${(1-pre)*10-ss(0,.45,p)*16}vh,0)`;const o=ss(.85,1,pre)*(1-ss(.1,.26,p));q.hs.style.opacity=q.hh.style.opacity=o;q.fl.style.opacity=ss(.86,.985,p)}
   if(k in RT){S[k]&&S[k].draw(t,p,M);const a=ss(.4,.72,p),R=RT[k];R[1].style.transform=`translate3d(0,${(1-a)*46}%,0)`;R[1].style.opacity=a<.01?0:1;R[1].style.clipPath=a>.999?'none':`inset(-30% -5% ${(1-a)*100}% -5%)`;R[2].style.opacity=R[3].style.opacity=ss(.6,.78,p);if(k=='r2')q.aw.style.transform=`translate3d(0,${-ss(.02,.56,p)*(innerWidth<821?96:89)}%,0)`}
