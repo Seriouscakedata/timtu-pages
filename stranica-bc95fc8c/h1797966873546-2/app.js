@@ -71,7 +71,7 @@ function frame(time){
  }
  // стрелка лифта
  const dv=y-(frame.y||0);frame.y=y;if(Math.abs(dv)>1.5||F%20==0){const m=y+60;let u=geo[0];for(const g of geo)if(m>=g.t)u=g;const fl=/letter|intro|past|makes/.test(u.el.className);if(!fl)q.bar.classList.remove('away');else if(Math.abs(dv)>1.5)q.bar.classList.toggle('away',dv>0)}const mid=y+vh*.5;let cur=geo[0];for(const g of geo)if(mid>=g.t)cur=g;nd+=(cur.d-nd)*.09;q.needle.style.transform=`rotate(${nd}deg)`;
- if(F%6==0){const top=y+46;let u=geo[0];for(const g of geo)if(top>=g.t)u=g;const c=u.el.classList,dk=(c.contains('letter')||c.contains('intro')||c.contains('past')||c.contains('write')||(c.contains('r1')&&prog(u)<.36))&&top<geo.at(-1).t+geo.at(-1).h&&!mEl.classList.contains('open');q.bar.classList.toggle('dark',dk);q.dial.forEach((a,i)=>a.classList.toggle('on',cur.d==-72+i*36))}
+ if(F%6==0){const top=y+46;let u=geo[0];for(const g of geo)if(top>=g.t)u=g;const c=u.el.classList,dk=(c.contains('letter')||c.contains('intro')||c.contains('past')||c.contains('write')||(c.contains('r1')&&prog(u)<.36)||(c.contains('house')&&prog(u)>.7))&&top<geo.at(-1).t+geo.at(-1).h&&!mEl.classList.contains('open');q.bar.classList.toggle('dark',dk);q.dial.forEach((a,i)=>a.classList.toggle('on',cur.d==-72+i*36))}
  PK.o+=(PK.to-PK.o)*.12;if(PK.o>.01){PK.x+=(M.x*innerWidth-PK.x)*.2;PK.y+=((1-M.y)*vh-PK.y)*.2;pk.style.opacity=PK.o;pk.style.transform=`translate3d(${PK.x+40}px,${PK.y-pk.offsetHeight*.55}px,0) scale(${.7+PK.o*.3}) rotate(${(Mt.x-M.x)*50}deg)`}else pk.style.opacity=0;
  if(aopen){ang+=av;av*=.94;if(drag==null&&Math.abs(av)<.03)av=-.03;ring.style.transform=`translateZ(${-ring.dataset.r}px) rotateY(${ang}deg)`}
 }
