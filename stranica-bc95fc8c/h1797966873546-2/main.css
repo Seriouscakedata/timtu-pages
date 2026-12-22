@@ -207,3 +207,4 @@ footer{background:var(--night);color:var(--cream);padding:15vh var(--g) 40px;pos
 .nogl .hero .stick{background:#14150b url(spring-wide.webp) 50%/cover}.r2 .stick{background:var(--night) url(renoir-wide.webp) 50%/cover}.r3 .stick{background:var(--wine)}
 .past,.intro,.letter{overflow-x:clip}
 .letter{margin-top:-60vh;margin-top:-60svh;z-index:1}
+.house .flood{z-index:3}
