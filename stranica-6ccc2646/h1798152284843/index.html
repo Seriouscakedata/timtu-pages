@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas Quiz</title>
+<meta name="description" content="20 funny questions about animals and science. Pick your answers and see your score.">
+<meta property="og:title" content="Christmas Quiz ❄ 20 funny questions">
+<meta property="og:description" content="Pick your answers and see your score at the end.">
+<meta property="og:type" content="website"><meta name="theme-color" content="#123a29"><meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<style>
+:root{--g:#1e5b3e;--dk:#123a29;--r:#a61f2b;--cream:#fdf9f0;--ink:#23302a;--line:#d9d2c0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:radial-gradient(circle at 50% 0,#24694a,var(--dk) 70%) fixed;color:var(--ink);font:18px/1.45 Georgia,'Times New Roman',serif;display:flex;flex-direction:column;align-items:center;padding:28px 14px 32px;overflow-x:hidden}
+main{width:100%;max-width:640px;background:var(--cream);border-radius:16px;padding:26px 24px 28px;box-shadow:0 14px 40px #0006;position:relative;z-index:1}
+h1{color:var(--r);font-size:34px;line-height:1.15;margin:8px 0 10px;text-align:center;text-wrap:balance}
+h2{color:var(--g);font-size:23px;line-height:1.3;margin:16px 0 18px;text-wrap:pretty}
+h1:focus,h2:focus{outline:none}
+.c{text-align:center}.c p{margin:0 auto 22px;max-width:30em}
+.meta{display:flex;justify-content:space-between;font-size:16px;color:#56645c}
+.bar{height:6px;background:#e9e2d0;border-radius:9px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--r);transition:width .3s}
+.o{display:flex;gap:12px;align-items:baseline;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:13px 15px;margin:0 0 10px;font:inherit;color:inherit;cursor:pointer;min-height:52px}
+.o b{color:var(--g);flex:none}.o span{flex:1}.o em{font-style:normal;font-weight:bold;flex:none}
+@media(hover:hover){.o:enabled:hover{border-color:var(--g);background:#f3f8f3}}
+.o:disabled{cursor:default;opacity:1;color:#5c665f}
+.o.ok{border-color:var(--g);background:#e4f1e8;color:var(--dk);font-weight:bold}
+.o.no{border-color:var(--r);background:#fbe9e9;color:#7c1620}.o.no b{color:inherit}
+.why{border-left:4px solid var(--g);padding:2px 0 2px 14px;margin:18px 0 20px}.why.bad{border-color:var(--r)}
+.why strong{display:block;color:var(--g)}.why.bad strong{color:var(--r)}
+.btn{display:block;width:100%;border:0;border-radius:12px;background:var(--r);color:#fff;font:bold 19px Georgia,serif;padding:15px;min-height:54px;cursor:pointer;margin-top:10px}
+.btn:hover{background:#8c1822}.btn.s{background:none;color:var(--g);border:2px solid var(--g)}.btn.s:hover{background:#eef5ef}
+button:focus-visible{outline:3px solid #d69a2d;outline-offset:2px}
+.score{font-size:76px;line-height:1;color:var(--r);font-weight:bold;margin:14px 0 4px}.score small{font-size:32px;color:var(--g)}
+.rev{list-style:none;padding:0;margin:14px 0 0;text-align:left;font-size:16.5px}.rev li{border-top:1px solid var(--line);padding:12px 0 12px 30px;position:relative}
+.rev li::before{content:'✓';position:absolute;left:4px;color:var(--g);font-weight:bold}.rev li.x::before{content:'✗';color:var(--r)}
+.rev p{margin:0}.rev .a{color:var(--g);font-weight:bold}.rev .y{color:var(--r)}
+h3{color:var(--g);margin:30px 0 0;font-size:21px;text-align:left}
+.f{position:fixed;top:-30px;color:#fff;opacity:.35;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(200deg)}}
+@media(max-width:420px){main{padding:20px 16px 22px}h1{font-size:30px}h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.f{display:none}.bar i{transition:none}}
+</style></head><body>
+<main id="m"></main>
+<noscript><p style="color:#fff">Please turn on JavaScript to play.</p></noscript>
+<script>
+const Q=[{"k": 1, "en": {"q": "The astronomer Kepler was too broke to buy a friend a New Year present. What did he give him in 1611?", "o": ["A map of the stars", "An essay about a snowflake", "A horoscope for the year", "A telescope"], "w": "The friend had said he wanted nothing, so Kepler gave him “next to nothing”: 24 pages on why snowflakes have six sides."}}, {"k": 0, "en": {"q": "Winnie-the-Pooh turned 100 in 2026. Around his birthday, a real bear walked into a California library at 6 a.m. What did it do?", "o": ["Ate a jar of honey", "Got stuck in the doorway", "Made off with a teddy bear", "Fell asleep in the reading room"], "w": "It popped into the canteen, finished the honey and left. Pooh would have called it “a little something”."}}, {"k": 3, "en": {"q": "How do African wild dogs vote on whether to go hunting?", "o": ["They howl in chorus", "They wag their tails", "They raise a paw", "They sneeze"], "w": "If a senior dog calls the vote, three sneezes will do. If a junior one does, it takes at least ten."}}, {"k": 2, "en": {"q": "What colour is a zebra if you shave it?", "o": ["White", "Pink", "Black", "Still stripy"], "w": "Zebras are really black with white stripes."}}, {"k": 3, "en": {"q": "In an experiment, 120 people ate identical chips. Which ones tasted best?", "o": ["Their own", "Chips they were offered", "Chips stolen while a neighbour looked away", "Chips stolen from the grumpiest neighbour"], "w": "They scored 8.48 out of 9. People’s own chips got just 6."}}, {"k": 3, "en": {"q": "How many “legs” does a kangaroo walk on when it’s in no hurry?", "o": ["Two", "Three", "Four", "Five"], "w": "The fifth leg is its tail. It pushes the body forward as hard as all the other legs put together."}}, {"k": 1, "en": {"q": "How do flamingos get pinker before the dating season?", "o": ["They sunbathe", "They put on make-up", "They bathe in pink clay", "They pinch themselves until they blush"], "w": "The colour comes from a gland near the tail. A flamingo picks it up on its cheeks and rubs it over its neck and back."}}, {"k": 0, "en": {"q": "What was painted on cows’ bottoms in Botswana to stop lions eating them?", "o": ["Eyes", "Crosses", "A lion’s face", "Zebra stripes"], "w": "In four years, lions didn’t eat a single cow with painted eyes. They killed 4 with crosses and 15 with no markings."}}, {"k": 2, "en": {"q": "A physicist wrote a paper alone but used “we” all the way through. Rather than retype it, he added a co-author. Who?", "o": ["His boss", "His mother-in-law", "His Siamese cat", "An imaginary professor"], "w": "Chester the cat became co-author F. D. C. Willard. The physicist handed out copies signed with a paw print."}}, {"k": 1, "en": {"q": "Where does the ninja’s black costume come from?", "o": ["The samurai army", "Puppet theatre", "Hollywood", "A monastery"], "w": "Stagehands wore black because the audience was meant to ignore them. Real ninjas dressed as peasants, monks and merchants."}}, {"k": 0, "en": {"q": "What do rats do when you tickle them?", "o": ["Laugh", "Fall asleep", "Sneeze", "Play dead"], "w": "We can’t hear it, because they laugh at 50 kHz. They also jump for joy and chase your hand for more."}}, {"k": 2, "en": {"q": "How does a female dragonfly get rid of an annoying admirer?", "o": ["She changes colour", "She calls her friends", "She plays dead", "She hides underwater"], "w": "She drops to the ground, legs in the air, and waits for him to leave. It works almost 80% of the time."}}, {"k": 3, "en": {"q": "What did scientists attach to chicks to make them walk like a T. rex?", "o": ["Stilts", "Heavy little boots", "False teeth", "A tail like a sink plunger"], "w": "The chicks wore it for 12 weeks and began to stride from the hip, like dinosaurs."}}, {"k": 0, "en": {"q": "Who saved a colony of little penguins from foxes on an Australian island?", "o": ["A sheepdog", "An angry goose", "A llama", "An ostrich"], "w": "A dog called Oddball, who used to guard chickens. On her very first night, a penguin pecked her on the nose."}}, {"k": 1, "en": {"q": "Magpies hardly ever steal, but one kept robbing a car repair garage. What did it take?", "o": ["Coins", "Spanners", "Car keys", "Teaspoons"], "w": "Researchers found only two magpie thefts reported in the press. The other was an engagement ring."}}, {"k": 2, "en": {"q": "Which question won a French physicist an Ig Nobel Prize?", "o": ["Why do cats land on their feet?", "How much does a purr weigh?", "Can a cat be considered a liquid?", "Why do cats hate water?"], "w": "A cat fills any container, so it must flow. The method: put down an empty box and wait."}}, {"k": 3, "en": {"q": "How do sperm whales sleep?", "o": ["On the seabed", "On their backs", "In a circle, holding tails", "Upright, as if standing"], "w": "They hang there for about 12 minutes, then swim on."}}, {"k": 1, "en": {"q": "A scientist put a “patient” in a brain scanner, and it showed the brain reacting to photos of people. Who was the patient?", "o": ["A mannequin", "A dead salmon from a shop", "A pumpkin", "A teddy bear"], "w": "It proved that brain-scanning software can get things wrong."}}, {"k": 0, "en": {"q": "Two engineers picked up the echo of the Big Bang, but first they blamed the noise in their antenna on something else. What?", "o": ["Pigeons", "Mice", "Neighbours with a radio", "Spies"], "w": "Pigeons had made a mess of the antenna. They were moved 50 kilometres away and were back within days."}}, {"k": 2, "en": {"q": "A 12-centimetre pufferfish wants to impress a female. What does he build?", "o": ["A tower of shells", "A cave of stones", "A two-metre pattern in the sand", "A raft of seaweed"], "w": "He works with his fins for 7–9 days and decorates it with bits of shell. Divers puzzled over these circles for years."}}];
+const T={en:{t:'Christmas Quiz',i:'20 funny questions about animals and science. Pick an answer, find out if you’re right, and see your score at the end.',go:'Start',q:n=>`Question ${n} of 20`,s:n=>`Score: ${n}`,ok:'Correct!',no:a=>`Not quite. The answer is ${a}.`,nx:'Next question',fin:'See my score',again:'Play again',sh:'Share my score',cp:'Copied. Paste it into a chat',er:'Copying didn’t work here',rv:'Your answers',you:'You chose: ',msg:n=>`I scored ${n} out of 20 in the Christmas Quiz! Can you beat me?`,
+r:[[20,'A perfect score! Are you sure you’re not Kepler?'],[15,'Brilliant! You’ve earned the biggest mince pie.'],[10,'Well done! The wild dogs sneeze in your honour.'],[5,'Not bad! The cat would add you as a co-author.'],[0,'The salmon did about as well. Try again, you know the answers now!']]}};
+const L={en:'ABCD'},K='xmasquiz2',m=document.getElementById('m');
+let S={l:'en',a:[],p:-1};// p: -1 start, 0..19 question, 20 result
+try{const o=JSON.parse(localStorage.getItem(K));if(o&&T[o.l]&&Array.isArray(o.a)&&o.p>=-1&&o.p<=20&&o.a.length>=o.p)S=o}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const score=()=>S.a.filter((x,i)=>x===Q[i].k).length;
+function el(t,c,x,p){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;if(p)p.append(e);return e}
+function btn(x,c,f,p){const b=el('button',c,x,p);b.type='button';b.onclick=f;return b}
+function go(p){S.p=p;draw();scrollTo(0,0);const h=m.querySelector('h1,h2');h.tabIndex=-1;h.focus({preventScroll:true})}
+function draw(){
+ save();const t=T[S.l];
+ m.textContent='';
+ if(S.p<0){const c=el('div','c','',m);el('h1','','❄ '+t.t+' ❄',c);el('p','',t.i,c);btn(t.go,'btn',()=>go(0),c);return}
+ if(S.p>19){
+  const n=score(),c=el('div','c','',m);el('h1','',t.t,c);const s=el('div','score',n,c);el('small','',' / 20',s);el('p','',t.r.find(r=>n>=r[0])[1],c);
+  const sh=btn(t.sh,'btn',async()=>{const url=location.href.split('#')[0],text=t.msg(n);
+   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name=='AbortError')return}}
+   try{await navigator.clipboard.writeText(text+' '+url);sh.textContent=t.cp}catch(e){sh.textContent=t.er}},c);
+  btn(t.again,'btn s',()=>{S.a=[];go(0)},c);
+  el('h3','',t.rv,m);const u=el('ul','rev','',m);
+  Q.forEach((q,i)=>{const d=q[S.l],ok=S.a[i]===q.k,li=el('li',ok?'':'x','',u);el('p','',d.q,li);if(!ok)el('p','y',t.you+d.o[S.a[i]],li);el('p','a',d.o[q.k],li)});return}
+ const i=S.p,q=Q[i],d=q[S.l],a=S.a[i],done=a!=null;
+ const me=el('div','meta','',m);el('span','',t.q(i+1),me);el('span','',t.s(score()),me);
+ el('i','','',el('div','bar','',m)).style.width=(i+(done?1:0))*5+'%';
+ el('h2','',d.q,m);
+ d.o.forEach((o,n)=>{const b=btn('','o'+(done?n==q.k?' ok':n==a?' no':'':''),()=>{if(S.a[i]!=null)return;S.a[i]=n;draw();const x=document.getElementById('nx');x.focus({preventScroll:true});x.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},m);
+  el('b','',L[S.l][n],b);el('span','',o,b);if(done&&(n==q.k||n==a))el('em','',n==q.k?'✓':'✗',b);b.disabled=done});
+ if(done){const ok=a===q.k,w=el('div','why'+(ok?'':' bad'),'',m);w.setAttribute('role','status');el('strong','',ok?t.ok:t.no(L[S.l][q.k]),w);el('span','',d.w,w);btn(i<19?t.nx:t.fin,'btn',()=>go(i+1),m).id='nx'}
+}
+for(let i=0;i<14;i++){const f=el('div','f','❄',document.body);f.setAttribute('aria-hidden','true');f.style.cssText=`left:${i*7.3}%;font-size:${12+i*7%16}px;animation-duration:${11+i*5%9}s;animation-delay:-${i*3.7%15}s`}
+draw();
+</script></body></html>
