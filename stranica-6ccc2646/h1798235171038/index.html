@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Французский с нуля до B1</title><meta name="description" content="Репетитор французского: правила, упражнения, глаголы, повторение.">
+<meta property="og:title" content="Репетитор французского"><meta property="og:description" content="24 урока, упражнения, глаголы, повторение.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-title" content="Français">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23dcb768'/><circle cx='50' cy='50' r='42' fill='%232c5aa6'/><text x='50' y='66' font-size='46' font-family='Georgia' fill='white' text-anchor='middle'>Fr</text></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap">
+<style>
+:root{--bg:#f1f1f6;--card:#fff;--ink:#1c2036;--mut:#5d6279;--line:#dcdde8;--gold:#a97b27;--goldl:#dcb768;
+--a1:#b04468;--a1d:#7d2747;--a1l:#f8e6ec;--a2:#2c5aa6;--a2d:#173a78;--a2l:#e4ecf9;--b1:#22735a;--b1d:#0f4a38;--b1l:#e0f1ea;
+--c:var(--a2);--cd:var(--a2d);--cl:var(--a2l);--ok:#1c7a4f;--okl:#e2f4ea;--no:#b3261e;--nol:#fcebe9;
+--ser:Literata,Georgia,'Times New Roman',serif;--san:'Golos Text',-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.lA1{--c:var(--a1);--cd:var(--a1d);--cl:var(--a1l)}.lA2{--c:var(--a2);--cd:var(--a2d);--cl:var(--a2l)}.lB1{--c:var(--b1);--cd:var(--b1d);--cl:var(--b1l)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--san);min-height:100vh;overflow-wrap:break-word}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus{outline:none}:focus-visible{outline:3px solid var(--goldl);outline-offset:2px}
+[lang=fr]{font-family:var(--ser)}
+h1,h2,h3{font-family:var(--ser);line-height:1.2;margin:0;font-weight:600;text-wrap:balance}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;align-items:center;gap:24px;min-height:62px}
+.logo{border:0;background:none;padding:6px 0;font:600 21px/1 var(--ser);color:var(--ink)}
+nav{display:flex;gap:4px;margin-left:auto}
+nav button{border:0;background:none;padding:10px 14px;border-radius:10px;color:var(--mut);min-height:44px}
+nav button.on{background:var(--a2l);color:var(--a2d);font-weight:600}
+nav .n{background:var(--a1);color:#fff;border-radius:99px;font-size:13px;padding:1px 7px;margin-left:5px}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3466b8,#173a78 75%);border-radius:22px;margin:24px 0 0;padding:44px 40px;box-shadow:inset 0 0 0 1px #ffffff30,0 0 0 3px var(--bg),0 0 0 4.5px var(--goldl)}
+.hero svg.gu{position:absolute;right:-150px;top:50%;width:680px;height:680px;transform:translateY(-50%);opacity:.5;-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 45%);mask-image:linear-gradient(90deg,transparent 8%,#000 45%)}
+.hero>div{position:relative;max-width:540px}
+.hero h1{font-size:40px;margin:0 0 12px}.hero p{margin:0 0 24px;color:#e6edfa;font-size:18px}
+.btn{border:0;border-radius:13px;background:var(--c);color:#fff;font-weight:600;padding:13px 24px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn:hover{background:var(--cd)}.btn.g{background:#fff;color:#173a78}.btn.g:hover{background:#e6edfa}
+.btn.o{background:none;color:var(--cd);box-shadow:inset 0 0 0 1.5px var(--c)}.btn.o:hover{background:var(--cl)}
+.hero .btn.o{color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff90}.hero .btn.o:hover{background:#ffffff1f}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.week{display:flex;gap:7px;align-items:center;margin-top:26px;font-size:15px;color:#e6edfa}
+.week i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #ffffff80}.week i.on{background:var(--goldl);box-shadow:none}.week span{margin-left:6px}
+.lvl{margin:44px 0 0}.lvl>h2{font-size:27px;color:var(--cd)}.lvl>p{margin:4px 0 18px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.les{display:flex;gap:16px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;min-height:92px;transition:border-color .15s}
+.les:hover{border-color:var(--c)}.les.now{border:2px solid var(--c);padding:13px 15px}
+.les b{display:block;font:600 18px/1.25 var(--ser)}.les span span{color:var(--mut);font-size:15px;display:block}.les em{font-style:normal;color:var(--c);font-size:14px;font-weight:600}
+.med{position:relative;flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:var(--cd);background:var(--cl);font:600 21px/1 var(--ser);overflow:hidden}
+.med svg{position:absolute;inset:0;width:100%;height:100%;opacity:.3;color:var(--c)}
+.med.done{background:radial-gradient(circle at 35% 25%,color-mix(in srgb,var(--c) 75%,#fff),var(--c) 45%,var(--cd));color:#fff;box-shadow:0 0 0 2.5px var(--card),0 0 0 4.5px var(--goldl)}
+.med.done svg{color:#fff;opacity:.42}.med span{position:relative}
+.foot{margin:46px 0 40px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}.foot .row{margin-top:10px}
+.lnk{border:0;background:none;padding:6px 0;color:var(--a2);text-decoration:underline;text-underline-offset:3px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0 0}
+.page{max-width:720px;margin:0 auto;padding:26px 20px 60px}
+.page>h1{font-size:33px;margin-bottom:8px}.lead{color:var(--mut);margin:0 0 24px;font-size:18px}
+.sbar{display:flex;align-items:center;gap:14px;padding:14px 20px;max-width:760px;margin:0 auto}
+.x{border:0;background:none;width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;color:var(--mut);flex:none}.x:hover{background:#e3e4ee}
+.pb{flex:1;height:9px;background:#dfe0ea;border-radius:9px;overflow:hidden}.pb i{display:block;height:100%;background:var(--c);border-radius:9px;transition:width .3s}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 26px}.steps button{border:0;background:none;padding:8px 14px;border-radius:99px;color:var(--mut);min-height:42px}.steps button.on{background:var(--c);color:#fff;font-weight:600}
+.gr p{margin:0 0 16px;max-width:64ch}.gr p b{color:var(--cd)}
+.tw{overflow-x:auto;margin:0 0 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%}td,th{padding:9px 15px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child th{border-top:0;background:var(--cl);color:var(--cd);font-weight:600;font-size:15px}td b{color:var(--c)}
+.ex{list-style:none;margin:0 0 20px;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.ex li{display:flex;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}.ex li:first-child{border-top:0}
+.ex li div{flex:1}.ex [lang=fr]{font-size:19px;display:block;line-height:1.35}.ex .r{color:var(--mut);font-size:16px}
+.au{border:0;background:var(--cl);color:var(--cd);width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center}.au:hover{background:var(--c);color:#fff}.au svg{width:21px;height:21px}
+.au.big{width:84px;height:84px}.au.big svg{width:38px;height:38px}
+.nt{border-left:3px solid var(--goldl);padding:2px 0 2px 16px;color:#43475c;margin:0 0 22px}
+.wc{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:0 14px}
+.q{padding-top:14px}.kind{color:var(--mut);margin:0 0 8px}.q h2{font-size:27px;line-height:1.35;margin:0 0 6px;font-weight:500}.q .ruq{color:var(--mut);margin:0 0 20px;font-size:18px}
+.gap{display:inline-block;min-width:74px;border-bottom:2.5px solid var(--c);text-align:center;color:var(--c)}
+.opts{display:grid;gap:10px;margin:22px 0 0}.opt{display:flex;gap:12px;align-items:center;text-align:left;background:var(--card);border:1.5px solid #cdcfdd;border-radius:14px;padding:13px 17px;min-height:56px;font-size:19px}
+.opt:enabled:hover{border-color:var(--c);background:var(--cl)}.opt:disabled{cursor:default;color:var(--mut)}
+.opt.ok{border-color:var(--ok);background:var(--okl);color:#0f5133;font-weight:600}.opt.no{border-color:var(--no);background:var(--nol);color:#8b1a14}
+.opt u{margin-left:auto;text-decoration:none;font:600 15px var(--san)}
+.in{width:100%;border:2px solid #c3c5d6;border-radius:14px;padding:14px 17px;font:21px/1.3 var(--ser);background:var(--card);margin-top:16px}.in:focus{border-color:var(--c);outline:none}
+.in.ok{border-color:var(--ok);background:var(--okl)}.in.no{border-color:var(--no);background:var(--nol)}
+.acc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.acc button{border:1px solid var(--line);background:var(--card);border-radius:9px;width:42px;height:42px;font:19px var(--ser)}.acc button:hover{border-color:var(--c)}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.line{min-height:66px;border-bottom:2px solid #c3c5d6;display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;margin-top:14px}.bank{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;min-height:54px}
+.tok{border:1.5px solid #cdcfdd;background:var(--card);border-radius:12px;padding:10px 15px;font:20px/1.2 var(--ser);min-height:46px}.tok:enabled:hover{border-color:var(--c)}.tok.sel{background:var(--c);border-color:var(--c);color:#fff}.tok.gone{visibility:hidden}.tok.bad{border-color:var(--no);background:var(--nol)}
+.mt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.mt .tok{width:100%;text-align:left;font-size:18px;min-height:60px}.mt .tok.r{font-family:var(--san);font-size:16px}.mt .tok.hit{border-color:var(--ok);background:var(--okl);color:#0f5133;opacity:.65}
+.fb{margin-top:24px;border-radius:16px;padding:18px 20px;background:var(--okl)}.fb.no{background:var(--nol)}.fb.mid{background:#fbf2dd}.fb h3{font-size:20px;margin:0 0 6px;color:#0f5133}.fb.no h3{color:#8b1a14}.fb.mid h3{color:#6d4a07}.fb p{margin:0 0 8px}.fb .a{font:600 21px/1.35 var(--ser)}.fb .btn{margin-top:8px}
+.cen{text-align:center}.cen .row,.cen .act{justify-content:center}.cen .med{margin:10px auto 22px;width:132px;height:132px;font-size:40px}
+.big{font:600 22px var(--ser)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 24px}.chip{border:1.5px solid #cdcfdd;background:var(--card);border-radius:12px;padding:9px 15px;min-height:46px;text-align:left}.chip.on{border-color:var(--c);background:var(--cl);color:var(--cd);font-weight:600}
+.sel{border:1.5px solid #cdcfdd;background:var(--card);border-radius:12px;padding:10px 14px;min-height:46px;max-width:100%}
+.vt{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:16px}.vt section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.vt h3{font-size:18px;color:var(--cd)}.vt small{color:var(--mut);font-size:14px;display:block;margin-bottom:8px}.vt div{font:17px/1.6 var(--ser)}
+.ta{width:100%;min-height:210px;border:1.5px solid #cdcfdd;border-radius:14px;padding:14px;background:var(--card);font-size:15px;line-height:1.5}
+.page h2.s{font-size:22px;margin:30px 0 6px}
+.rv{list-style:none;padding:0;margin:20px 0 0;text-align:left}.rv li{border-top:1px solid var(--line);padding:12px 0}
+@media(max-width:700px){body{font-size:17px;padding-bottom:76px}body.ses{padding-bottom:0}.wrap{padding:0 16px}header.top .wrap{min-height:54px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;z-index:6}nav button{padding:8px 8px;font-size:15px;flex:1}
+.hero{padding:30px 24px;margin-top:16px}.hero h1{font-size:31px}.hero p{font-size:17px}.hero svg.gu{right:-400px;top:62%;opacity:.4}.steps{gap:2px;flex-wrap:nowrap;margin-bottom:20px}.steps button{padding:8px 10px;font-size:15.5px}
+.grid{grid-template-columns:1fr}.page{padding:20px 16px 50px}.page>h1{font-size:28px}.q h2{font-size:24px}.sbar{padding:10px 12px}td,th{padding:8px 11px}.opt{font-size:18px}.fb .btn,.act .btn{flex:1 1 auto}.lvl{margin-top:36px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<svg id="gs" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>
+<header class="top"><div class="wrap"><button class="logo" data-go="home" lang="fr">Mon français</button><nav aria-label="Разделы"></nav></div></header>
+<main id="m"></main><noscript>Включи JavaScript, чтобы заниматься.</noscript>
+<script>
+const L=[];
+L.push(
+{lv:"A1",t:"Как это читается",fr:"Les sons",goal:"Прочитаешь вслух любое простое слово и поздороваешься",
+g:[
+{p:"По-французски читают по правилам: одно сочетание букв почти всегда даёт один звук. Выучи сочетания, и незнакомое слово перестанет пугать. Нажимай на примеры и повторяй вслух."},
+{tb:[["Пишем","Слышим","Пример"],["ou","у","v<b>ou</b>s"],["u","губы как для «у», язык как для «и»","t<b>u</b>"],["oi","уа","m<b>oi</b>"],["ai, ei","э","l<b>ai</b>t"],["au, eau","о","b<b>eau</b>"],["eu, œu","похоже на «ё» без «й»","d<b>eu</b>x"],["an, en","носовое «а»","bl<b>an</b>c"],["on","носовое «о»","b<b>on</b>"],["in, ain","носовое «э»","p<b>ain</b>"],["ch","ш","<b>ch</b>at"],["gn","нь","monta<b>gn</b>e"],["ç; c перед e, i","с","<b>ç</b>a"],["qu","к","<b>qu</b>i"]]},
+{p:"<b>Последние согласные обычно молчат:</b> Paris, petit, vous. Чаще всего читаются c, r, f, l: avec, bonjour, neuf, hôtel. Но в конце глаголов -er звучит как «э»: parler. Буква <b>h</b> не читается никогда."},
+{p:"<b>Конечная -e без значка не читается,</b> зато заставляет звучать согласную перед ней: petit (последняя t молчит), petite (t слышна)."},
+{p:"<b>Связывание.</b> Если следующее слово начинается с гласной, молчащая согласная часто оживает: vous avez звучит как «вузавэ»."},
+{e:[["Bonjour, ça va ?","Здравствуйте, как дела?"],["Vous avez un beau chat.","У вас красивый кот."],["Un café, s'il vous plaît.","Кофе, пожалуйста."],["Merci beaucoup, au revoir !","Большое спасибо, до свидания!"]]}],
+dlg:[["A","Bonjour, madame !","Здравствуйте, мадам!"],["B","Bonjour ! Ça va ?","Здравствуйте! Как дела?"],["A","Ça va bien, merci. Et vous ?","Хорошо, спасибо. А у вас?"],["B","Très bien, merci.","Очень хорошо, спасибо."]],
+v:[["bonjour","здравствуйте"],["bonsoir","добрый вечер"],["merci","спасибо"],["s'il vous plaît","пожалуйста (просьба)"],["au revoir","до свидания"],["oui","да"],["non","нет"],["beaucoup","много, очень"],["pardon","извините"]],
+ex:[
+{c:"Как читается сочетание <b>oi</b> в слове <i lang=fr>moi</i>?",o:["уа","ой","о","и"],w:"oi даёт «уа»: moi, trois, boire."},
+{c:"В каком слове последняя согласная <b>не читается</b>?",o:["Paris","avec","neuf","hôtel"],w:"Конечная s молчит. А c, f, l в конце чаще читаются."},
+{l:"deux",o:["deux","du","dans","dos"],w:"eu в deux: губы округлены, звук между «э» и «о»."},
+{l:"vous",o:["vous","vu","veau","vois"],w:"ou = «у». Сравни: vu читается с узким u, veau как «во», vois как «вуа»."},
+{c:"Где слышна буква <b>t</b> в конце?",o:["petite","petit","chat","lait"],w:"Конечная -e сама молчит, но заставляет звучать t перед ней."},
+{c:"Как звучит <b>ch</b> в слове <i lang=fr>chat</i>?",o:["ш","ч","х","к"],w:"ch = «ш»: chat, chocolat, chercher."},
+{l:"beau",o:["beau","bout","bois","bœuf"],w:"eau = «о». Поэтому beau звучит как «бо»."},
+{f:"Un café, ___ vous plaît.",a:["s'il"],ru:"Кофе, пожалуйста.",w:"s'il vous plaît дословно «если вам угодно»."},
+{b:"Ça va bien merci",z:"Ça va bien, merci.",ru:"Хорошо, спасибо."},
+{d:"Merci beaucoup !",ru:"Большое спасибо!"},
+{t:"До свидания, мадам!",a:["Au revoir madame"],w:"Во Франции к приветствию и прощанию принято добавлять madame или monsieur: так вежливее."}]},
+
+{lv:"A1",t:"Кто ты: глагол être",fr:"Se présenter",goal:"Расскажешь, кто ты, откуда и кем работаешь",
+g:[
+{p:"По-русски мы говорим «я русская» и пропускаем глагол. По-французски он обязателен: <b>être</b>, «быть»."},
+{tb:[["Кто","être","По-русски"],["je","<b>suis</b>","я"],["tu","<b>es</b>","ты"],["il / elle / on","<b>est</b>","он / она / мы (в разговоре)"],["nous","<b>sommes</b>","мы"],["vous","<b>êtes</b>","вы"],["ils / elles","<b>sont</b>","они"]]},
+{p:"<b>On</b> в живой речи постоянно заменяет nous: on est à Paris, «мы в Париже». Глагол при нём как у il и elle."},
+{p:"<b>Профессия идёт без артикля:</b> je suis gemmologue. Имя называют через je m'appelle, «меня зовут»."},
+{p:"<b>Tu или vous.</b> С незнакомыми, клиентами и старшими говори vous. На tu переходят друзья, семья и часто коллеги."},
+{e:[["Je m'appelle Lola.","Меня зовут Лола."],["Je suis gemmologue.","Я геммолог."],["Vous êtes de Paris ?","Вы из Парижа?"],["On est à Londres.","Мы в Лондоне."],["Elles sont russes.","Они русские."]]}],
+dlg:[["A","Bonjour, je m'appelle Claire. Et vous ?","Здравствуйте, меня зовут Клер. А вас?"],["B","Enchantée ! Je suis Lola.","Очень приятно! Я Лола."],["A","Vous êtes de Londres ?","Вы из Лондона?"],["B","Je suis russe, mais j'habite à Londres.","Я русская, но живу в Лондоне."]],
+v:[["je m'appelle","меня зовут"],["enchantée","очень приятно (говорит женщина)"],["russe","русский, русская"],["anglais","англичанин, английский"],["le collègue","коллега (мужчина)"],["l'expert (m)","эксперт"],["la bijoutière","ювелир (женщина)"],["ici","здесь"],["aussi","тоже"]],
+ex:[
+{f:"Je ___ gemmologue.",a:["suis"],ru:"Я геммолог.",w:"je → suis."},
+{f:"Vous ___ de Paris ?",a:["êtes"],ru:"Вы из Парижа?",w:"vous → êtes, с «крышечкой» над первой e."},
+{c:"On ___ à Londres.",o:["est","sommes","êtes","sont"],w:"on по смыслу «мы», но глагол как у il и elle: on est."},
+{c:"Как сказать «Она эксперт»?",o:["Elle est experte.","Elle est expert un.","Elle experte.","Elle a experte."],w:"После être профессия стоит без артикля, а сам глагол пропускать нельзя."},
+{b:"Nous sommes à Paris",ru:"Мы в Париже.",x:["êtes"]},
+{f:"Ils ___ anglais.",a:["sont"],ru:"Они англичане.",w:"ils → sont."},
+{c:"К новому клиенту в магазине обращаемся на…",o:["vous","tu","on","il"],w:"С незнакомыми взрослыми всегда vous."},
+{d:"Je suis russe.",ru:"Я русская."},
+{t:"Меня зовут Лола.",a:["Je m'appelle Lola"],w:"Дословно «я себя называю»."},
+{t:"Ты в Париже?",a:["Tu es à Paris","Est-ce que tu es à Paris","Es-tu à Paris","T'es à Paris"],w:"В разговоре вопрос часто делают одной интонацией: Tu es à Paris ?"}]},
+
+{lv:"A1",t:"Род и артикли",fr:"Un, une, le, la",goal:"Поставишь правильный артикль к предмету",
+g:[
+{p:"Все французские слова мужского или женского рода, среднего нет. Род часто не совпадает с русским: «кольцо» по-французски женское, <b>la bague</b>. Поэтому учи слово сразу с артиклем."},
+{tb:[["","Мужской","Женский","Много"],["какой-то, один из","<b>un</b> collier","<b>une</b> bague","<b>des</b> bijoux"],["именно этот, известный","<b>le</b> collier","<b>la</b> bague","<b>les</b> bijoux"]]},
+{p:"<b>Un / une / des</b> вводят предмет впервые: «(какое-то) кольцо». <b>Le / la / les</b> указывают на уже известный предмет или говорят о предметах вообще: j'aime les bijoux, «я люблю украшения»."},
+{p:"Перед гласной и немой h артикли le и la теряют гласную: <b>l'</b>or, <b>l'</b>émeraude, <b>l'</b>homme."},
+{p:"<b>Подсказки по окончанию.</b> На -tion, -té, -ette, -ure слова чаще женские: la collection, la beauté, la gravure. На -age, -ment, -eau чаще мужские: le mariage, le monument, le tableau."},
+{p:"<b>Множественное число</b> обычно получает -s, которую не слышно. Слова на -eau берут -x: un tableau, des tableaux. Исключение, которое тебе пригодится: un bijou, des bijou<b>x</b>."},
+{e:[["C'est une bague en or.","Это золотое кольцо."],["La bague est ancienne.","Кольцо старинное."],["J'aime les bijoux.","Я люблю украшения."],["Voici l'émeraude.","Вот изумруд."]]}],
+dlg:[["A","Qu'est-ce que c'est ?","Что это?"],["B","C'est une broche.","Это брошь."],["A","Et la pierre ?","А камень?"],["B","C'est un saphir.","Это сапфир."]],
+v:[["la bague","кольцо"],["le collier","колье"],["la broche","брошь"],["le bracelet","браслет"],["la pierre","камень"],["l'or (m)","золото"],["l'argent (m)","серебро; деньги"],["la perle","жемчужина"],["le bijou","украшение"]],
+ex:[
+{c:"C'est ___ bague.",o:["une","un","des","le"],w:"bague женского рода: une bague, la bague."},
+{c:"___ collier est magnifique.",o:["Le","La","L'","Les"],w:"collier мужского рода и начинается с согласной."},
+{f:"C'est ___ saphir.",a:["un"],ru:"Это сапфир.",w:"saphir мужского рода, называем впервые: un."},
+{c:"Множественное число от <i lang=fr>un bijou</i>:",o:["des bijoux","des bijous","les bijou","des bijou"],w:"bijou входит в маленькую группу слов на -ou, которые берут -x."},
+{f:"J'aime ___ perles.",a:["les"],ru:"Я люблю жемчуг (жемчужины вообще).",w:"О предметах вообще говорим с определённым артиклем: les."},
+{c:"___ émeraude est verte.",o:["L'","La","Le","Un"],w:"émeraude женского рода, но перед гласной la превращается в l'."},
+{c:"Какое слово мужского рода?",o:["tableau","collection","beauté","gravure"],w:"-eau указывает на мужской род, а -tion, -té, -ure на женский."},
+{b:"C'est une broche ancienne",ru:"Это старинная брошь.",x:["un"]},
+{d:"La pierre est un saphir.",ru:"Камень – сапфир."},
+{t:"Это жемчужина.",a:["C'est une perle"],w:"perle женского рода, предмет называем впервые: une."}]},
+
+{lv:"A1",t:"У меня есть: avoir",fr:"Avoir, il y a",goal:"Скажешь, что у тебя есть, сколько лет и что где находится",
+g:[
+{p:"По-русски «у меня есть кот», по-французски «я имею кота». Нужен глагол <b>avoir</b>."},
+{tb:[["Кто","avoir"],["j'","<b>ai</b>"],["tu","<b>as</b>"],["il / elle / on","<b>a</b>"],["nous","<b>avons</b>"],["vous","<b>avez</b>"],["ils / elles","<b>ont</b>"]]},
+{p:"<b>Не путай на слух:</b> ils ont, «у них есть», со звуком «з» посередине и ils sont, «они есть», со звуком «с». Разница в одном звуке."},
+{p:"<b>С avoir говорят о том, что по-русски выражается иначе:</b>"},
+{e:[["J'ai quarante-six ans.","Мне сорок шесть лет."],["J'ai faim.","Я голодна."],["Tu as froid ?","Тебе холодно?"],["Vous avez raison.","Вы правы."],["J'ai besoin d'un café.","Мне нужен кофе."]]},
+{p:"<b>Il y a</b> значит «есть, находится»: il y a un musée ici, «здесь есть музей». Форма не меняется ни по числу, ни по роду."},
+{p:"<b>Числа.</b> 1 un, 2 deux, 3 trois, 4 quatre, 5 cinq, 6 six, 7 sept, 8 huit, 9 neuf, 10 dix, 20 vingt, 30 trente, 40 quarante, 50 cinquante, 60 soixante. Дальше счёт складывают: 70 = soixante-dix (60 + 10), 80 = quatre-vingts (4 × 20), 90 = quatre-vingt-dix."}],
+dlg:[["A","Vous avez des enfants ?","У вас есть дети?"],["B","Oui, j'ai un fils. Il a douze ans.","Да, у меня сын. Ему двенадцать лет."],["A","Et vous avez un chat ?","А кот у вас есть?"],["B","Non, mais il y a un chien au bureau !","Нет, но в офисе есть собака!"]],
+v:[["avoir faim","быть голодным"],["avoir soif","хотеть пить"],["avoir raison","быть правым"],["avoir besoin de","нуждаться в"],["le chien","собака"],["le fils","сын"],["la fille","дочь; девочка"],["l'an (m)","год"],["le bureau","офис; письменный стол"]],
+ex:[
+{f:"J'___ une question.",a:["ai"],ru:"У меня вопрос.",w:"j'ai, с апострофом перед гласной."},
+{f:"Vous ___ raison.",a:["avez"],ru:"Вы правы.",w:"avoir raison: дословно «иметь правоту»."},
+{c:"Как сказать «Мне сорок лет»?",o:["J'ai quarante ans.","Je suis quarante ans.","J'ai quarante.","Je suis quarante."],w:"Возраст «имеют», и слово ans пропускать нельзя."},
+{l:"ils ont",o:["ils ont","ils sont","elles sont","il est"],w:"Между ils и ont слышен звук «з»: это связывание."},
+{c:"___ deux musées dans cette rue.",o:["Il y a","Il y ont","Il est","Ils sont"],w:"«Есть, находится» всегда il y a, даже если предметов много."},
+{c:"<i lang=fr>quatre-vingt-dix</i> – это…",o:["90","80","70","24"],w:"4 × 20 + 10 = 90."},
+{l:"soixante-dix",o:["70","60","17","90"],w:"60 + 10 = 70."},
+{b:"J'ai besoin d'un café",ru:"Мне нужен кофе.",x:["suis"]},
+{d:"Tu as froid ?",ru:"Тебе холодно?"},
+{t:"У нас есть собака.",a:["Nous avons un chien","On a un chien","Nous avons une chienne","On a une chienne"],w:"nous avons или разговорное on a."}]},
+
+{lv:"A1",t:"Глаголы на -er и отрицание",fr:"Parler, ne … pas",goal:"Скажешь, что делаешь и чего не делаешь",
+g:[
+{p:"Большинство французских глаголов кончаются на -er и спрягаются одинаково. Убери -er и добавь окончание."},
+{tb:[["Кто","parler, говорить","Слышим"],["je","parl<b>e</b>","парль"],["tu","parl<b>es</b>","парль"],["il / elle / on","parl<b>e</b>","парль"],["nous","parl<b>ons</b>","парло(н)"],["vous","parl<b>ez</b>","парлэ"],["ils / elles","parl<b>ent</b>","парль"]]},
+{p:"Четыре формы из шести звучат одинаково. Окончание <b>-ent</b> у глаголов не читается совсем."},
+{p:"<b>Отрицание охватывает глагол с двух сторон:</b> je <b>ne</b> parle <b>pas</b>. Перед гласной ne теряет e: je <b>n'</b>aime <b>pas</b>. В разговоре ne часто глотают, но на письме он нужен."},
+{p:"<b>После отрицания un, une, des превращаются в de:</b> j'ai un chat, je n'ai pas <b>de</b> chat. С être этого не происходит: ce n'est pas un chat."},
+{e:[["Je travaille à Londres.","Я работаю в Лондоне."],["Nous cherchons une broche.","Мы ищем брошь."],["Je ne parle pas bien français.","Я плохо говорю по-французски."],["Il n'aime pas le thé.","Он не любит чай."],["Je n'ai pas de voiture.","У меня нет машины."]]},
+{n:"Одна форма переводится двумя способами: je travaille значит и «я работаю вообще», и «я сейчас работаю»."}],
+dlg:[["A","Vous parlez français ?","Вы говорите по-французски?"],["B","Un peu. Je ne parle pas très bien.","Немного. Я говорю не очень хорошо."],["A","Mais si ! Vous travaillez à Paris ?","Да нет же, хорошо! Вы работаете в Париже?"],["B","Non, je travaille à Londres, dans une bijouterie.","Нет, я работаю в Лондоне, в ювелирном магазине."]],
+v:[["parler","говорить"],["travailler","работать"],["habiter","жить (где-то)"],["chercher","искать"],["aimer","любить, нравиться"],["regarder","смотреть"],["porter","носить (одежду, украшения)"],["trouver","находить"],["un peu","немного"]],
+ex:[
+{f:"Nous ___ une bague ancienne.",a:["cherchons"],h:"chercher",ru:"Мы ищем старинное кольцо.",w:"nous → -ons."},
+{f:"Elles ___ à Paris.",a:["habitent"],h:"habiter",ru:"Они живут в Париже.",w:"elles → -ent; на слух это не отличить от habite."},
+{f:"Tu ___ des perles ?",a:["portes"],h:"porter",ru:"Ты носишь жемчуг?",w:"tu → -es. Буква s на конце почти всегда выдаёт tu."},
+{c:"Je ___ la télé.",o:["ne regarde pas","regarde ne pas","n'regarde pas","ne pas regarde"],w:"ne стоит перед глаголом, pas после него."},
+{c:"Je n'ai pas ___ chien.",o:["de","un","le","des"],w:"После отрицания un превращается в de."},
+{c:"Ce n'est pas ___ diamant.",o:["un","de","des","d'"],w:"С être артикль сохраняется: ce n'est pas un diamant."},
+{b:"Il n'aime pas le thé",ru:"Он не любит чай.",x:["de"]},
+{d:"Je travaille à Londres.",ru:"Я работаю в Лондоне."},
+{t:"Я не говорю по-английски.",a:["Je ne parle pas anglais","Je parle pas anglais","Je ne parle pas l'anglais"],w:"После parler язык обычно идёт без артикля."},
+{t:"Мы работаем здесь.",a:["Nous travaillons ici","On travaille ici"],w:"nous travaillons или on travaille."}]},
+
+{lv:"A1",t:"Прилагательные",fr:"Beau, belle, ancien",goal:"Опишешь вещь: цвет, возраст, размер",
+g:[
+{p:"Прилагательное подстраивается под предмет. Обычно женский род получает <b>-e</b>, множественное число <b>-s</b>."},
+{tb:[["","Мужской","Женский"],["один","un collier noir","une bague noir<b>e</b>"],["много","des colliers noir<b>s</b>","des bagues noir<b>es</b>"]]},
+{p:"<b>Если -e уже есть,</b> род ничего не меняет: rouge, jaune, magnifique."},
+{tb:[["Мужской","Женский","Перевод"],["ancien","ancien<b>ne</b>","старинный"],["blanc","blan<b>che</b>","белый"],["vieux","vie<b>ille</b>","старый"],["beau","be<b>lle</b>","красивый"],["nouveau","nouve<b>lle</b>","новый"],["précieux","précieu<b>se</b>","драгоценный"],["long","long<b>ue</b>","длинный"]]},
+{p:"<b>Место.</b> Почти все прилагательные стоят <b>после</b> слова: une pierre bleue. Перед ним ставят короткие и частые: beau, joli, petit, grand, bon, vieux, nouveau, jeune. Une petite boîte bleue, «маленькая синяя шкатулка»."},
+{p:"Перед мужским словом на гласную beau, vieux, nouveau меняются: un <b>bel</b> objet, un <b>vieil</b> homme, un <b>nouvel</b> expert."},
+{e:[["C'est une belle bague ancienne.","Это красивое старинное кольцо."],["La boîte est petite et bleue.","Шкатулка маленькая и синяя."],["J'ai deux perles blanches.","У меня две белые жемчужины."],["Quel bel objet !","Какая красивая вещь!"]]}],
+dlg:[["A","Regardez cette petite boîte.","Посмотрите на эту маленькую шкатулку."],["B","Elle est magnifique ! Elle est ancienne ?","Она великолепна! Она старинная?"],["A","Oui. L'émail est bleu et la pierre est blanche.","Да. Эмаль синяя, а камень белый."],["B","Quel bel objet !","Какая красивая вещь!"]],
+v:[["beau, belle","красивый"],["petit, petite","маленький"],["grand, grande","большой"],["ancien, ancienne","старинный"],["blanc, blanche","белый"],["bleu, bleue","синий"],["vert, verte","зелёный"],["la boîte","шкатулка, коробка"],["l'émail (m)","эмаль"]],
+ex:[
+{f:"une pierre ___",a:["bleue"],h:"синий",ru:"синий камень",w:"pierre женского рода, поэтому bleue."},
+{f:"une perle ___",a:["blanche"],h:"белый",ru:"белая жемчужина",w:"blanc → blanche."},
+{c:"une broche ___",o:["ancienne","ancien","anciens","anciene"],w:"ancien удваивает n: ancienne."},
+{c:"Где правильный порядок?",o:["une petite boîte verte","une verte petite boîte","une boîte petite verte","une verte boîte petite"],w:"petit стоит перед словом, цвет после."},
+{c:"un ___ objet",o:["bel","beau","belle","beaux"],w:"Перед мужским словом на гласную beau превращается в bel."},
+{f:"des pierres ___",a:["précieuses"],h:"précieux",ru:"драгоценные камни",w:"précieux → précieuse, во множественном числе précieuses."},
+{b:"C'est une belle bague ancienne",ru:"Это красивое старинное кольцо.",x:["beau"]},
+{c:"deux ___ colliers",o:["beaux","beau","belles","bels"],w:"Мужской род, множественное число: beaux."},
+{d:"La boîte est petite et bleue.",ru:"Шкатулка маленькая и синяя."},
+{t:"Это большая белая жемчужина.",a:["C'est une grande perle blanche","C'est une grosse perle blanche"],w:"grande или grosse перед словом, blanche после. О крупной жемчужине чаще говорят grosse."}]},
+
+{lv:"A1",t:"Вопросы",fr:"Où, quand, combien ?",goal:"Спросишь дорогу, цену, время работы",
+g:[
+{p:"Один и тот же вопрос можно задать тремя способами."},
+{tb:[["Способ","Пример","Где уместно"],["интонация","Vous parlez russe ?","в разговоре"],["est-ce que","<b>Est-ce que</b> vous parlez russe ?","везде, самый удобный"],["перестановка","<b>Parlez-vous</b> russe ?","вежливо, на письме"]]},
+{p:"<b>Est-ce que</b> читается «эс кё» и ставится в начало, порядок слов дальше обычный. Перед гласной: est-ce qu'il."},
+{tb:[["Слово","Значение"],["où","где, куда"],["quand","когда"],["comment","как"],["combien (de)","сколько"],["pourquoi","почему"],["qui","кто"],["qu'est-ce que","что"],["quel, quelle","какой, какая"]]},
+{p:"<b>Quel</b> согласуется со словом: quel prix, quelle heure, quels bijoux, quelles pierres."},
+{e:[["Où est le musée ?","Где музей?"],["Combien ça coûte ?","Сколько это стоит?"],["Quand est-ce que vous fermez ?","Когда вы закрываетесь?"],["Qu'est-ce que vous cherchez ?","Что вы ищете?"],["Quelle est l'adresse ?","Какой адрес?"],["Pourquoi est-ce que c'est fermé ?","Почему закрыто?"]]}],
+dlg:[["A","Excusez-moi, où est le musée, s'il vous plaît ?","Извините, где музей?"],["B","C'est tout droit, puis à gauche.","Прямо, потом налево."],["A","Merci. Est-ce que c'est ouvert le mardi ?","Спасибо. По вторникам открыто?"],["B","Ah non, le mardi, c'est fermé !","О нет, по вторникам закрыто!"]],
+v:[["où","где, куда"],["quand","когда"],["combien","сколько"],["pourquoi","почему"],["ouvert, ouverte","открытый"],["fermé, fermée","закрытый"],["à gauche","налево, слева"],["à droite","направо, справа"],["tout droit","прямо"]],
+ex:[
+{c:"___ est la gare ? – À gauche.",o:["Où","Qui","Quand","Combien"],w:"Где? = où. Значок над u отличает его от ou, «или»."},
+{f:"___ ça coûte ?",a:["Combien"],ru:"Сколько это стоит?",w:"combien = сколько."},
+{c:"___ heure est-il ?",o:["Quelle","Quel","Que","Quels"],w:"heure женского рода: quelle heure."},
+{b:"Est-ce que vous parlez russe",ru:"Вы говорите по-русски?",x:["parler"]},
+{c:"___ vous cherchez ?",o:["Qu'est-ce que","Est-ce","Quel","Qui est"],w:"Что вы ищете? = Qu'est-ce que vous cherchez ?"},
+{f:"___ est-ce que vous fermez ? – À dix-huit heures.",a:["Quand","À quelle heure"],ru:"Когда вы закрываетесь? – В шесть вечера.",w:"По ответу видно, что спрашивают о времени."},
+{c:"– ___ ? – Parce que c'est lundi.",o:["Pourquoi","Comment","Où","Combien"],w:"parce que, «потому что», отвечает на pourquoi."},
+{l:"à droite",o:["направо","прямо","налево","назад"],w:"В droite слышна t: направо. В tout droit последней t не слышно: прямо."},
+{d:"Où est le musée ?",ru:"Где музей?"},
+{t:"Где вы работаете?",a:["Où est-ce que vous travaillez","Où travaillez-vous","Vous travaillez où"],w:"Верны все три способа: est-ce que, перестановка или интонация."}]},
+
+{lv:"A1",t:"В кафе: немного хлеба",fr:"Du, de la, des",goal:"Закажешь еду и напитки",
+g:[
+{p:"Когда берёшь не всё, а <b>какое-то количество</b>, нужен частичный артикль. По-русски здесь часто родительный падеж: «выпить воды», «купить сыра»."},
+{tb:[["Род","Артикль","Пример"],["мужской","<b>du</b>","du pain, хлеб"],["женский","<b>de la</b>","de la confiture, варенье"],["перед гласной","<b>de l'</b>","de l'eau, вода"],["много","<b>des</b>","des œufs, яйца"]]},
+{p:"<b>Сравни:</b> j'aime <b>le</b> fromage, «люблю сыр вообще», но je mange <b>du</b> fromage, «ем сыр, сколько-то»."},
+{p:"<b>После отрицания и после слов количества остаётся просто de:</b> pas de sucre, beaucoup de beurre, un verre d'eau, un kilo de pommes."},
+{tb:[["","prendre, брать","boire, пить"],["je","prends","bois"],["tu","prends","bois"],["il / elle","prend","boit"],["nous","prenons","buvons"],["vous","prenez","buvez"],["ils / elles","prennent","boivent"]]},
+{p:"<b>Je voudrais</b>, «я бы хотела», вежливая формула заказа. Je veux звучит резко."},
+{e:[["Je voudrais un croissant et de la confiture.","Я бы хотела круассан и варенье."],["Vous prenez du sucre ?","Вы кладёте сахар?"],["Je ne bois pas de vin.","Я не пью вино."],["L'addition, s'il vous plaît.","Счёт, пожалуйста."]]}],
+dlg:[["A","Bonjour, vous désirez ?","Здравствуйте, что желаете?"],["B","Je voudrais un café crème et un croissant.","Я бы хотела кофе со сливками и круассан."],["A","Avec du beurre et de la confiture ?","С маслом и вареньем?"],["B","De la confiture, oui, mais pas de beurre, merci.","Варенье да, а масла не надо, спасибо."]],
+v:[["le pain","хлеб"],["le fromage","сыр"],["le beurre","масло"],["l'eau (f)","вода"],["la confiture","варенье"],["le vin","вино"],["l'œuf (m)","яйцо"],["l'addition (f)","счёт"],["je voudrais","я бы хотел(а)"]],
+ex:[
+{c:"Au petit-déjeuner, je mange ___ fromage.",o:["du","de la","de","des"],w:"Едим некоторое количество, слово мужского рода: du."},
+{c:"J'adore ___ fromage.",o:["le","du","de","la"],w:"После aimer, adorer, détester речь о вещи вообще: le."},
+{f:"Je bois ___ eau.",a:["de l'"],ru:"Я пью воду.",w:"Перед гласной de l'."},
+{f:"Il n'y a pas ___ sucre.",a:["de"],ru:"Сахара нет.",w:"После отрицания просто de."},
+{c:"un verre ___ vin rouge",o:["de","du","de le","des"],w:"После слов количества просто de: un verre de, un kilo de, beaucoup de."},
+{f:"Vous ___ un dessert ?",a:["prenez"],h:"prendre",ru:"Вы будете десерт?",w:"vous prenez."},
+{f:"Nous ___ du thé.",a:["buvons"],h:"boire",ru:"Мы пьём чай.",w:"У boire корень меняется: je bois, но nous buvons."},
+{b:"Je voudrais un croissant et de la confiture",ru:"Я бы хотела круассан и варенье.",x:["du"]},
+{d:"L'addition, s'il vous plaît.",ru:"Счёт, пожалуйста."},
+{t:"Я бы хотела чай без сахара.",a:["Je voudrais un thé sans sucre","Je voudrais du thé sans sucre"],w:"После sans, «без», артикль обычно не нужен."}]},
+
+{lv:"A1",t:"Куда и откуда: aller, venir",fr:"Aller, venir, le futur proche",goal:"Расскажешь, куда едешь и что собираешься делать",
+g:[
+{tb:[["","aller, идти / ехать","venir, приходить"],["je","<b>vais</b>","viens"],["tu","<b>vas</b>","viens"],["il / elle / on","<b>va</b>","vient"],["nous","allons","venons"],["vous","allez","venez"],["ils / elles","<b>vont</b>","viennent"]]},
+{p:"<b>À</b> значит «в, на, к», <b>de</b> значит «из, от». С артиклями le и les они сливаются."},
+{tb:[["","+ le","+ la","+ l'","+ les"],["à","<b>au</b> musée","à la gare","à l'hôtel","<b>aux</b> puces"],["de","<b>du</b> musée","de la gare","de l'hôtel","<b>des</b> puces"]]},
+{p:"<b>Города и страны.</b> Город: à Paris. Женская страна: en France, en Russie. Мужская: au Japon. Много: aux États-Unis. К человеку: <b>chez</b> Claire, chez le bijoutier."},
+{p:"<b>Ближайшее будущее</b> делается в два шага: aller + глагол в начальной форме. Je <b>vais acheter</b> une bague, «я куплю кольцо, собираюсь купить». Отрицание вокруг aller: je ne vais pas acheter."},
+{p:"<b>Venir de</b> + глагол значит «только что»: je viens d'arriver, «я только что приехала»."},
+{e:[["Je vais au musée.","Я иду в музей."],["Nous allons en France.","Мы едем во Францию."],["Elle vient de la gare.","Она идёт с вокзала."],["On va dîner chez Claire.","Мы поужинаем у Клер."],["Je viens d'arriver.","Я только что приехала."]]}],
+dlg:[["A","Qu'est-ce que tu vas faire ce week-end ?","Что будешь делать в выходные?"],["B","Je vais aller à Paris !","Поеду в Париж!"],["A","Super ! Tu vas au Louvre ?","Здорово! Пойдёшь в Лувр?"],["B","Non, je vais aux puces de Saint-Ouen.","Нет, я иду на блошиный рынок Сент-Уан."]],
+v:[["aller","идти, ехать"],["venir","приходить"],["la gare","вокзал"],["le musée","музей"],["demain","завтра"],["les puces (f)","блошиный рынок"],["chez","у, к (кому-то)"],["arriver","приезжать, приходить"],["rester","оставаться"]],
+ex:[
+{f:"Je ___ à Paris demain.",a:["vais"],h:"aller",ru:"Я завтра еду в Париж.",w:"je vais."},
+{c:"Nous allons ___ musée.",o:["au","à le","à la","aux"],w:"à + le = au."},
+{c:"Il vient ___ bureau.",o:["du","de le","de la","des"],w:"de + le = du."},
+{c:"Elle habite ___ France.",o:["en","à","au","aux"],w:"Женские страны: en France, en Russie, en Italie."},
+{c:"Je vais ___ le bijoutier.",o:["chez","à","aux","en"],w:"К человеку: chez."},
+{f:"Ils ___ acheter un tableau.",a:["vont"],h:"aller",ru:"Они собираются купить картину.",w:"ils vont + acheter: ближайшее будущее."},
+{b:"Nous n'allons pas rester ici",ru:"Мы не останемся здесь.",x:["restons"],w:"Отрицание охватывает aller, а не второй глагол."},
+{c:"<i lang=fr>Je viens d'arriver.</i> Это значит:",o:["Я только что приехала.","Я сейчас приеду.","Я приехала давно.","Я прихожу каждый день."],w:"venir de + глагол = только что."},
+{d:"On va dîner chez Claire.",ru:"Мы поужинаем у Клер."},
+{t:"Я собираюсь работать завтра.",a:["Je vais travailler demain","Demain je vais travailler"],w:"vais + travailler."}]},
+
+{lv:"A1",t:"Мой, твой, этот",fr:"Mon, ma, mes, ce, cette",goal:"Расскажешь о семье и покажешь нужную вещь",
+g:[
+{p:"<b>Притяжательное слово согласуется с предметом, а не с хозяином.</b> Поэтому son père значит и «его отец», и «её отец»."},
+{tb:[["Чей","Мужской","Женский","Много"],["мой","mon","ma","mes"],["твой","ton","ta","tes"],["его, её","son","sa","ses"],["наш","notre","notre","nos"],["ваш","votre","votre","vos"],["их","leur","leur","leurs"]]},
+{p:"Перед женским словом на гласную вместо ma, ta, sa ставят <b>mon, ton, son</b>: mon amie, «моя подруга». Так легче произносить."},
+{tb:[["Этот","Перед согласной","Перед гласной"],["мужской","<b>ce</b> collier","<b>cet</b> objet"],["женский","<b>cette</b> bague","<b>cette</b> émeraude"],["много","<b>ces</b> bijoux","<b>ces</b> objets"]]},
+{p:"Чтобы уточнить «вот это» или «вон то», добавь -ci или -là: cette bague-ci, cette bague-là."},
+{e:[["Voici ma mère et mon père.","Вот мои мама и папа."],["Mon amie travaille à Drouot.","Моя подруга работает в Друо."],["Je voudrais voir cette broche.","Я бы хотела посмотреть эту брошь."],["Leurs enfants habitent à Lyon.","Их дети живут в Лионе."]]},
+{n:"Друо, Hôtel Drouot, – большой аукционный центр в Париже."}],
+dlg:[["A","C'est ta famille sur cette photo ?","Это твоя семья на фото?"],["B","Oui, voici mon mari et notre fils.","Да, вот мой муж и наш сын."],["A","Et cette dame ?","А эта дама?"],["B","C'est ma mère, avec son collier préféré.","Это моя мама, в своём любимом колье."]],
+v:[["la mère","мать"],["le père","отец"],["le mari","муж"],["la femme","женщина; жена"],["l'enfant (m, f)","ребёнок"],["l'ami, l'amie","друг, подруга"],["la sœur","сестра"],["le frère","брат"],["préféré, préférée","любимый"]],
+ex:[
+{c:"___ mère s'appelle Anna.",o:["Ma","Mon","Mes","Moi"],w:"mère женского рода: ma."},
+{c:"___ amie est experte.",o:["Mon","Ma","Mes","Me"],w:"amie женского рода, но начинается с гласной: mon amie."},
+{f:"Paul adore ___ sœur.",a:["sa"],ru:"Поль обожает свою сестру.",w:"Смотрим на sœur (женский род), а не на Поля."},
+{f:"Tu cherches ___ clés ?",a:["tes"],ru:"Ты ищешь свои ключи?",w:"Хозяин ты, ключей много: tes."},
+{c:"___ objet est ancien.",o:["Cet","Ce","Cette","Ces"],w:"objet мужского рода и на гласную: cet."},
+{f:"___ bague est magnifique.",a:["Cette"],ru:"Это кольцо великолепно.",w:"bague женского рода: cette."},
+{c:"Les Martin et ___ enfants",o:["leurs","leur","ses","son"],w:"Хозяев много и детей много: leurs."},
+{b:"Voici mon mari et notre fils",ru:"Вот мой муж и наш сын.",x:["ma"]},
+{d:"Je voudrais voir cette broche.",ru:"Я бы хотела посмотреть эту брошь."},
+{t:"Наши друзья живут во Франции.",a:["Nos amis habitent en France","Nos amis vivent en France","Nos amies habitent en France","Nos amies vivent en France"],w:"Много друзей: nos amis."}]}
+);
+L.push(
+{lv:"A2",t:"Могу, хочу, должна",fr:"Pouvoir, vouloir, devoir",goal:"Попросишь, предложишь и объяснишь, что нужно сделать",
+g:[
+{p:"Три самых полезных глагола. После них второй глагол стоит в начальной форме, предлог не нужен."},
+{tb:[["","pouvoir, мочь","vouloir, хотеть","devoir, быть должным"],["je","peux","veux","dois"],["tu","peux","veux","dois"],["il / elle","peut","veut","doit"],["nous","pouvons","voulons","devons"],["vous","pouvez","voulez","devez"],["ils / elles","peuvent","veulent","doivent"]]},
+{p:"<b>Глаголы на -ir и -re.</b> Две большие группы. У finir во множественном числе появляется -iss-, у vendre форма il идёт без окончания."},
+{tb:[["","finir, заканчивать","vendre, продавать"],["je","finis","vends"],["tu","finis","vends"],["il / elle","finit","vend"],["nous","finissons","vendons"],["vous","finissez","vendez"],["ils / elles","finissent","vendent"]]},
+{p:"<b>Savoir или pouvoir?</b> «Умею» = savoir: je sais nager. «Могу, есть возможность» = pouvoir: je peux venir demain."},
+{e:[["Vous pouvez répéter, s'il vous plaît ?","Вы можете повторить, пожалуйста?"],["Je veux apprendre le français.","Я хочу выучить французский."],["Nous devons partir.","Мы должны уйти."],["Il vend une montre ancienne.","Он продаёт старинные часы."],["Elle choisit une pierre.","Она выбирает камень."]]}],
+dlg:[["A","Je peux voir cette montre ?","Можно посмотреть эти часы?"],["B","Bien sûr. Vous voulez l'essayer ?","Конечно. Хотите примерить?"],["A","Oui, merci. Vous pouvez faire un prix ?","Да, спасибо. Вы можете уступить в цене?"],["B","Je dois demander au patron.","Мне надо спросить у хозяина."]],
+v:[["pouvoir","мочь"],["vouloir","хотеть"],["devoir","быть должным"],["savoir","знать, уметь"],["vendre","продавать"],["choisir","выбирать"],["la montre","наручные часы"],["demander","спрашивать, просить"],["bien sûr","конечно"]],
+ex:[
+{f:"Je ___ voir la montre ?",a:["peux"],h:"pouvoir",ru:"Можно посмотреть часы?",w:"je peux."},
+{f:"Ils ___ vendre la maison.",a:["veulent"],h:"vouloir",ru:"Они хотят продать дом.",w:"ils veulent."},
+{f:"Vous ___ signer ici.",a:["devez"],h:"devoir",ru:"Вы должны подписать здесь.",w:"vous devez."},
+{c:"Elle ___ nager.",o:["sait","peut de","connaît","sais"],ru:"Она умеет плавать.",w:"Уметь = savoir: elle sait."},
+{f:"Nous ___ à dix-huit heures.",a:["finissons"],h:"finir",ru:"Мы заканчиваем в шесть вечера.",w:"У finir во множественном числе появляется -iss-."},
+{c:"Il ___ des bijoux anciens.",o:["vend","vends","vendt","vende"],w:"У глаголов на -dre форма il без окончания: il vend."},
+{f:"Elles ___ une bague.",a:["choisissent"],h:"choisir",ru:"Они выбирают кольцо.",w:"choisir как finir: elles choisissent."},
+{b:"Vous pouvez répéter s'il vous plaît",z:"Vous pouvez répéter, s'il vous plaît ?",ru:"Вы можете повторить, пожалуйста?",x:["répétez"]},
+{d:"Nous devons partir.",ru:"Мы должны уйти."},
+{t:"Я хочу купить эту картину.",a:["Je veux acheter ce tableau","Je veux acheter cette peinture"],w:"tableau мужского рода: ce tableau. Предлог после veux не нужен."}]},
+
+{lv:"A2",t:"Мой день",fr:"Se lever, se coucher",goal:"Расскажешь о распорядке дня и назовёшь время",
+g:[
+{p:"Возвратные глаголы похожи на русские с -ся, только частица меняется вместе с лицом и стоит <b>перед</b> глаголом."},
+{tb:[["Кто","se lever, вставать"],["je","<b>me</b> lève"],["tu","<b>te</b> lèves"],["il / elle / on","<b>se</b> lève"],["nous","<b>nous</b> levons"],["vous","<b>vous</b> levez"],["ils / elles","<b>se</b> lèvent"]]},
+{p:"Перед гласной: je <b>m'</b>habille, tu <b>t'</b>habilles. Отрицание обнимает частицу вместе с глаголом: je <b>ne</b> me lève <b>pas</b> tôt."},
+{p:"После другого глагола частица тоже меняется: je vais <b>me</b> reposer, nous voulons <b>nous</b> reposer."},
+{tb:[["Время","По-французски"],["8:00","il est huit heures"],["8:15","huit heures et quart"],["8:30","huit heures et demie"],["8:45","neuf heures moins le quart"],["12:00","il est midi"]]},
+{p:"<b>Le</b> перед днём недели значит «каждый»: le lundi, «по понедельникам». Без артикля это ближайший день: lundi, «в понедельник»."},
+{e:[["Je me lève à sept heures.","Я встаю в семь."],["Il se couche tard.","Он ложится поздно."],["On ne se dépêche pas.","Мы не торопимся."],["Le dimanche, nous nous reposons.","По воскресеньям мы отдыхаем."],["Je vais me coucher.","Я иду спать."]]}],
+dlg:[["A","Tu te lèves à quelle heure ?","Ты во сколько встаёшь?"],["B","À six heures et demie. Je commence à neuf heures.","В полседьмого. Я начинаю в девять."],["A","Et le week-end ?","А в выходные?"],["B","Le samedi, je me repose. Je ne me dépêche pas !","По субботам отдыхаю. Никуда не тороплюсь!"]],
+v:[["se lever","вставать"],["se coucher","ложиться спать"],["s'habiller","одеваться"],["se reposer","отдыхать"],["se dépêcher","торопиться"],["tôt","рано"],["tard","поздно"],["midi","полдень"],["la semaine","неделя"]],
+ex:[
+{f:"Je ___ lève à sept heures.",a:["me"],ru:"Я встаю в семь.",w:"je → me."},
+{f:"Nous ___ reposons le dimanche.",a:["nous"],ru:"По воскресеньям мы отдыхаем.",w:"nous → nous: слово повторяется дважды, это нормально."},
+{c:"Tu ___ vite !",o:["t'habilles","te habilles","s'habille","m'habille"],w:"Перед гласной (h немая) te → t'."},
+{c:"<i lang=fr>huit heures et demie</i> – это…",o:["8:30","8:15","7:30","8:45"],w:"et demie = «и половина» от названного часа. По-русски «полдевятого»."},
+{b:"Je ne me lève pas tôt",ru:"Я не встаю рано.",x:["se"]},
+{c:"___, je travaille à la maison.",o:["Le lundi","Lundis","Au lundi","En lundi"],ru:"По понедельникам я работаю дома.",w:"le + день = каждый такой день."},
+{c:"Vous allez ___ reposer ?",o:["vous","se","nous","te"],w:"Частица подстраивается под vous, даже если глагол в начальной форме."},
+{l:"dix heures moins le quart",o:["9:45","10:15","10:45","9:15"],w:"Десять минус четверть = 9:45."},
+{d:"Il se couche tard.",ru:"Он ложится поздно."},
+{t:"Мы встаём в семь часов.",a:["Nous nous levons à sept heures","On se lève à sept heures"],w:"nous nous levons или on se lève."}]},
+
+{lv:"A2",t:"Прошедшее с avoir",fr:"Le passé composé (1)",goal:"Расскажешь, что сделала вчера",
+g:[
+{p:"Обычное прошедшее время для законченных действий. Состоит из двух частей: <b>avoir в настоящем + причастие</b>."},
+{e:[["J'ai acheté une broche.","Я купила брошь."],["Nous avons fini.","Мы закончили."],["Il a vendu la montre.","Он продал часы."]]},
+{tb:[["Глагол","Причастие","Пример"],["-er","<b>-é</b>","parler → parlé"],["-ir","<b>-i</b>","finir → fini"],["-re","<b>-u</b>","vendre → vendu"]]},
+{p:"<b>Неправильные причастия</b> встречаются очень часто, их лучше выучить сразу:"},
+{tb:[["Глагол","Причастие","Глагол","Причастие"],["avoir","eu","être","été"],["faire","fait","dire","dit"],["voir","vu","lire","lu"],["prendre","pris","mettre","mis"],["écrire","écrit","ouvrir","ouvert"],["pouvoir","pu","devoir","dû"],["boire","bu","recevoir","reçu"]]},
+{p:"<b>Отрицание вокруг avoir:</b> je <b>n'</b>ai <b>pas</b> vu, «я не видела». Туда же, между частями, встают déjà (уже), beaucoup (много)."},
+{e:[["Hier, j'ai vu un œuf de Fabergé.","Вчера я видела яйцо Фаберже."],["Tu as déjà mangé ?","Ты уже поела?"],["Je n'ai pas compris.","Я не поняла."],["Elle a écrit une lettre.","Она написала письмо."]]}],
+dlg:[["A","Qu'est-ce que tu as fait hier ?","Что ты делала вчера?"],["B","J'ai assisté à une vente aux enchères.","Была на аукционе."],["A","Tu as acheté quelque chose ?","Купила что-нибудь?"],["B","Non, mais j'ai vu une broche superbe !","Нет, но видела потрясающую брошь!"]],
+v:[["hier","вчера"],["déjà","уже"],["acheter","покупать"],["voir","видеть"],["prendre","брать"],["écrire","писать"],["comprendre","понимать"],["la vente aux enchères","аукцион"],["quelque chose","что-нибудь, что-то"]],
+ex:[
+{f:"J'ai ___ une broche.",a:["acheté"],h:"acheter",x:1,ru:"Я купила брошь.",w:"acheter → acheté. Без é это была бы форма настоящего времени."},
+{f:"Il a ___ la montre.",a:["vendu"],h:"vendre",ru:"Он продал часы.",w:"-re → -u: vendu."},
+{f:"Nous ___ fini.",a:["avons"],ru:"Мы закончили.",w:"nous avons + fini."},
+{c:"Tu as ___ une photo ?",o:["pris","prendu","prené","prendre"],w:"prendre → pris."},
+{c:"Je ___ compris.",o:["n'ai pas","ne pas ai","ai ne pas","n'ai"],w:"ne … pas охватывает только avoir."},
+{f:"Elle a ___ un café.",a:["bu"],h:"boire",ru:"Она выпила кофе.",w:"boire → bu."},
+{f:"Qu'est-ce que vous avez ___ ?",a:["fait"],h:"faire",ru:"Что вы сделали?",w:"faire → fait."},
+{b:"Tu as déjà vu ce musée",ru:"Ты уже видела этот музей.",x:["es"],w:"déjà стоит между avoir и причастием."},
+{d:"J'ai écrit une lettre.",ru:"Я написала письмо."},
+{t:"Я не видела фотографию.",a:["Je n'ai pas vu la photo","J'ai pas vu la photo","Je n'ai pas vu la photographie"],w:"voir → vu, отрицание вокруг ai."}]},
+
+{lv:"A2",t:"Прошедшее с être",fr:"Le passé composé (2)",goal:"Расскажешь о поездке: приехала, вышла, вернулась",
+g:[
+{p:"Небольшая группа глаголов берёт в прошедшем <b>être</b> вместо avoir. Почти все они о перемещении или перемене состояния. Удобно учить парами."},
+{tb:[["Глагол","Причастие","Пара","Причастие"],["aller, идти","allé","venir, прийти","venu"],["arriver, приехать","arrivé","partir, уехать","parti"],["entrer, войти","entré","sortir, выйти","sorti"],["monter, подняться","monté","descendre, спуститься","descendu"],["naître, родиться","né","mourir, умереть","mort"],["rester, остаться","resté","tomber, упасть","tombé"],["retourner, поехать снова","retourné","rentrer, вернуться домой","rentré"]]},
+{p:"<b>С être причастие согласуется с тем, о ком говорим,</b> как прилагательное: il est parti, elle est parti<b>e</b>, ils sont parti<b>s</b>, elles sont parti<b>es</b>. О себе ты пишешь: je suis arrivé<b>e</b>."},
+{p:"<b>Возвратные глаголы тоже с être:</b> je me suis levée, elle s'est couchée. Отрицание: je ne me suis pas levée."},
+{e:[["Je suis née en Russie.","Я родилась в России."],["Elle est partie hier.","Она уехала вчера."],["Nous sommes restés trois jours.","Мы пробыли три дня."],["Ils sont allés au marché.","Они ходили на рынок."],["Je me suis couchée tard.","Я легла поздно."]]},
+{n:"Если у sortir, monter, descendre есть прямое дополнение, нужен avoir: j'ai sorti la bague de la boîte, «я достала кольцо из коробки»."}],
+dlg:[["A","Tu es rentrée quand ?","Ты когда вернулась?"],["B","Hier soir. Le train est arrivé à minuit !","Вчера вечером. Поезд пришёл в полночь!"],["A","Et vous êtes allés à l'Opéra ?","А в Оперу вы ходили?"],["B","Non, nous sommes restés à l'hôtel.","Нет, мы остались в отеле."]],
+v:[["partir","уезжать, уходить"],["sortir","выходить"],["entrer","входить"],["naître","родиться"],["rentrer","возвращаться домой"],["tomber","падать"],["le train","поезд"],["le voyage","путешествие"],["le jour","день"]],
+ex:[
+{c:"Elle ___ arrivée hier.",o:["est","a","ont","es"],w:"arriver берёт être."},
+{f:"Anna est ___ à dix heures.",a:["partie"],h:"partir",ru:"Анна уехала в десять.",w:"Анна одна и женского рода: partie."},
+{f:"Ils sont ___ au marché.",a:["allés"],h:"aller",x:1,ru:"Они ходили на рынок.",w:"ils: добавляем -s, allés."},
+{c:"Nous ___ mangé au restaurant.",o:["avons","sommes","allons","êtes"],w:"manger не про перемещение, обычный avoir."},
+{c:"Il s'___ levé tôt.",o:["est","a","ai","et"],w:"Возвратные глаголы с être."},
+{f:"Je suis ___ en Russie. (говорит женщина)",a:["née"],h:"naître",x:1,ru:"Я родилась в России.",w:"naître → né, о женщине née."},
+{c:"J'___ sorti la bague de la boîte.",o:["ai","suis","est","es"],w:"Есть прямое дополнение (достала что?), поэтому avoir."},
+{b:"Nous sommes restés trois jours",ru:"Мы пробыли три дня.",x:["avons"]},
+{d:"Elle est partie hier.",ru:"Она уехала вчера."},
+{t:"Я легла поздно.",a:["Je me suis couchée tard"],w:"Возвратный глагол, être, женский род: couchée. Мужчина напишет couché."}]},
+
+{lv:"A2",t:"Его, её, ему, ей",fr:"Le, la, les, lui, leur",goal:"Перестанешь повторять одно и то же слово",
+g:[
+{p:"По-русски «я её вижу» и «я вижу её» одинаково верны. По-французски местоимение стоит <b>перед глаголом</b>."},
+{tb:[["","Кого? что?","Кому?"],["меня, мне","me","me"],["тебя, тебе","te","te"],["его, ему","<b>le</b>","<b>lui</b>"],["её, ей","<b>la</b>","<b>lui</b>"],["нас, нам","nous","nous"],["вас, вам","vous","vous"],["их, им","<b>les</b>","<b>leur</b>"]]},
+{p:"Перед гласной me, te, le, la сокращаются до m', t', l': je <b>l'</b>achète, «я его (её) покупаю»."},
+{p:"<b>Как выбрать.</b> Посмотри, есть ли после глагола à. Voir quelqu'un: je <b>la</b> vois. Téléphoner <b>à</b> quelqu'un: je <b>lui</b> téléphone."},
+{p:"<b>Не как в русском:</b> regarder, «смотреть на», и attendre, «ждать», берут прямое дополнение без предлога: je le regarde, je l'attends."},
+{p:"<b>Место:</b> je ne <b>la</b> vends pas; je vais <b>la</b> vendre; je <b>l'</b>ai vendue. В прошедшем с avoir причастие согласуется с le, la, les, потому что они стоят впереди."},
+{e:[["Cette broche ? Je la prends !","Эта брошь? Беру!"],["Je lui ai écrit hier.","Я ему (ей) вчера написала."],["Nous les cherchons.","Мы их ищем."],["Je ne le connais pas.","Я его не знаю."],["Tu peux leur montrer la bague ?","Можешь показать им кольцо?"]]}],
+dlg:[["A","Vous connaissez monsieur Laurent ?","Вы знаете месье Лорана?"],["B","Oui, je le connais bien. Je lui vends des montres.","Да, хорошо его знаю. Я продаю ему часы."],["A","Vous pouvez lui montrer cette pièce ?","Вы можете показать ему эту вещь?"],["B","Bien sûr, je vais l'appeler demain.","Конечно, я ему завтра позвоню."]],
+v:[["connaître","знать, быть знакомым"],["montrer","показывать"],["donner","давать"],["téléphoner à","звонить (кому)"],["attendre","ждать"],["écouter","слушать"],["la pièce","предмет; монета; комната"],["le client","клиент"],["bien","хорошо"]],
+ex:[
+{c:"Cette bague ? Je ___ prends.",o:["la","le","lui","les"],w:"Беру что? Кольцо, женский род: la."},
+{c:"Je ___ téléphone. (à Marie)",o:["lui","la","le","leur"],w:"téléphoner à: косвенное lui, для мужчин и женщин одинаково."},
+{f:"Les clients attendent ; je ___ montre la bague.",a:["leur"],ru:"Клиенты ждут; я показываю им кольцо.",w:"montrer quelque chose à quelqu'un: им = leur."},
+{f:"Le collier ? Je ___ ai vendu.",a:["l'"],ru:"Колье? Я его продала.",w:"Перед гласной le → l'."},
+{b:"Je ne le connais pas",ru:"Я его не знаю.",x:["lui"]},
+{c:"Je vais ___ demain. (la broche)",o:["la vendre","vendre la","lui vendre","vendre elle"],w:"Местоимение стоит перед тем глаголом, к которому относится: la vendre."},
+{c:"Les photos ? Je les ai ___ hier.",o:["prises","pris","prise","prendre"],w:"les = photos, женский род, много, и стоит впереди: prises."},
+{c:"Je ___ attends. (mon mari)",o:["l'","lui","le","la"],w:"attendre берёт прямое дополнение, перед гласной l'."},
+{d:"Je lui ai écrit hier.",ru:"Я ему вчера написала."},
+{t:"Я их ищу.",a:["Je les cherche"],w:"chercher без предлога: les."}]},
+
+{lv:"A2",t:"Было и случилось",fr:"L'imparfait",goal:"Расскажешь историю: обстановка и событие",
+g:[
+{p:"Во французском два главных прошедших. <b>Imparfait</b> рисует фон: что было, что происходило, какой была привычка. <b>Passé composé</b> сообщает событие: что случилось."},
+{p:"<b>Как построить.</b> Возьми форму nous в настоящем, убери -ons, добавь окончания. Nous av<b>ons</b> → j'av<b>ais</b>. Исключение одно: être → j'<b>ét</b>ais."},
+{tb:[["Кто","Окончание","parler","être"],["je","-ais","parlais","étais"],["tu","-ais","parlais","étais"],["il / elle / on","-ait","parlait","était"],["nous","-ions","parlions","étions"],["vous","-iez","parliez","étiez"],["ils / elles","-aient","parlaient","étaient"]]},
+{p:"Окончания -ais, -ait и -aient звучат одинаково: «э»."},
+{tb:[["Imparfait: фон","Passé composé: событие"],["Il pleuvait. Шёл дождь.","Il a plu. Прошёл дождь."],["Je dormais. Я спала.","Le téléphone a sonné. Зазвонил телефон."],["J'habitais à Moscou. Я жила в Москве.","J'ai déménagé. Я переехала."]]},
+{p:"<b>Подсказка из русского:</b> «делала, бывало, была» чаще imparfait; «сделала, случилось» чаще passé composé. Но если назван весь срок действия, нужен passé composé: j'ai travaillé quinze ans, «я проработала пятнадцать лет»."},
+{e:[["Quand j'étais petite, je collectionnais les pierres.","Когда я была маленькой, я собирала камни."],["Je regardais la vitrine quand il est entré.","Я смотрела на витрину, когда он вошёл."],["C'était magnifique !","Это было великолепно!"],["Il y avait beaucoup de monde.","Было много народу."]]}],
+dlg:[["A","Comment était la vente ?","Как прошёл аукцион?"],["B","Il y avait beaucoup de monde. Je regardais le catalogue…","Было много народу. Я смотрела каталог…"],["A","Et alors ?","И что?"],["B","Et soudain, un homme a crié : « Un million ! »","И вдруг один мужчина крикнул: «Миллион!»"]],
+v:[["avant","раньше; до"],["soudain","вдруг"],["pendant","во время, в течение"],["le monde","мир; народ, люди"],["la vitrine","витрина"],["pleuvoir","идти (о дожде)"],["dormir","спать"],["toujours","всегда; всё ещё"],["souvent","часто"]],
+ex:[
+{f:"Avant, j'___ à Moscou.",a:["habitais"],h:"habiter",ru:"Раньше я жила в Москве.",w:"Состояние в прошлом без границ: imparfait."},
+{f:"C'___ magnifique !",a:["était"],h:"être",ru:"Это было великолепно!",w:"être → ét-: c'était."},
+{c:"Je dormais quand soudain le téléphone ___ .",o:["a sonné","sonnait","sonne","sonner"],w:"Звонок оборвал сон: событие, passé composé."},
+{c:"Quand elle ___ petite, elle aimait les perles.",o:["était","a été","est","serait"],w:"Фон, описание: était."},
+{c:"Hier, il ___ une montre, puis il est rentré.",o:["a acheté","achetait","achète","acheter"],w:"Цепочка законченных действий: passé composé."},
+{f:"Nous ___ souvent au musée.",a:["allions"],h:"aller",ru:"Мы часто ходили в музей.",w:"Привычка: imparfait. nous allons → allions."},
+{c:"J'___ quinze ans dans un laboratoire, puis j'ai changé de métier.",o:["ai travaillé","travaillais","travaille","travaillait"],w:"Срок назван целиком (пятнадцать лет): passé composé."},
+{b:"Il y avait beaucoup de monde",ru:"Было много народу.",x:["des"]},
+{d:"Il pleuvait et j'avais froid.",ru:"Шёл дождь, и мне было холодно."},
+{t:"Я смотрела на витрину, когда он вошёл.",a:["Je regardais la vitrine quand il est entré","Je regardais la vitrine lorsqu'il est entré"],w:"Фон regardais, событие est entré."}]},
+
+{lv:"A2",t:"Лучше, старше, дороже",fr:"Plus, moins, meilleur",goal:"Сравнишь две вещи и выберешь лучшую",
+g:[
+{tb:[["Смысл","С прилагательным"],["больше","<b>plus</b> cher <b>que</b>, дороже чем"],["меньше","<b>moins</b> cher <b>que</b>, дешевле чем"],["так же","<b>aussi</b> cher <b>que</b>, такой же дорогой, как"]]},
+{p:"Прилагательное по-прежнему согласуется: cette bague est plus ancien<b>ne</b> que le collier."},
+{p:"<b>С существительными нужен de:</b> plus <b>de</b> clients, moins <b>de</b> temps, autant <b>de</b> pierres, «столько же камней»."},
+{p:"<b>Самый</b> = артикль + plus или moins: la pierre <b>la plus</b> rare, «самый редкий камень». «В мире, в коллекции» после него передают через de: la plus belle pièce <b>de la</b> collection."},
+{p:"<b>Два особых слова.</b> По-русски оба «лучше», по-французски разные:"},
+{tb:[["Обычное","Сравнение","Что описывает"],["bon, хороший","<b>meilleur(e)</b>","предмет: une meilleure photo"],["bien, хорошо","<b>mieux</b>","действие: elle parle mieux"]]},
+{e:[["Ce saphir est moins cher que ce rubis.","Этот сапфир дешевле этого рубина."],["C'est la plus belle pièce de la collection.","Это самая красивая вещь в коллекции."],["Votre photo est meilleure.","Ваша фотография лучше."],["Je comprends mieux maintenant.","Теперь я понимаю лучше."],["J'ai moins de temps que toi.","У меня меньше времени, чем у тебя."]]}],
+dlg:[["A","Quelle broche préférez-vous ?","Какую брошь вы предпочитаете?"],["B","La broche verte est plus ancienne.","Зелёная брошь старше."],["A","Oui, mais la bleue est en meilleur état.","Да, но синяя в лучшем состоянии."],["B","Alors je prends la bleue. Et elle est moins chère !","Тогда беру синюю. И она дешевле!"]],
+v:[["cher, chère","дорогой"],["rare","редкий"],["l'état (m)","состояние"],["meilleur, meilleure","лучший, лучше (о предмете)"],["mieux","лучше (о действии)"],["pire","хуже"],["le prix","цена; приз"],["le temps","время; погода"],["maintenant","теперь, сейчас"]],
+ex:[
+{f:"Le rubis est ___ cher que le quartz.",a:["plus"],ru:"Рубин дороже кварца.",w:"plus … que."},
+{f:"Cette bague est aussi ancienne ___ l'autre.",a:["que"],ru:"Это кольцо такое же старинное, как другое.",w:"Все сравнения соединяются через que."},
+{c:"Cette photo est ___ que l'autre.",o:["meilleure","mieux","plus bonne","plus bien"],w:"Описываем предмет, женский род: meilleure. Plus bonne не говорят."},
+{c:"Tu parles ___ que moi.",o:["mieux","meilleur","plus bien","plus bon"],w:"Описываем действие: mieux."},
+{c:"Il y a plus ___ clients le samedi.",o:["de","des","que","les"],w:"plus de + существительное."},
+{c:"C'est la pierre ___ rare du monde.",o:["la plus","plus","le plus","la mieux"],w:"pierre женского рода: la plus rare."},
+{b:"C'est la plus belle pièce de la collection",ru:"Это самая красивая вещь в коллекции.",x:["dans"],w:"«В коллекции» после «самый» передаётся через de."},
+{f:"Je n'ai pas autant ___ temps que toi.",a:["de"],ru:"У меня не столько времени, сколько у тебя.",w:"autant de + существительное."},
+{d:"Votre photo est meilleure.",ru:"Ваша фотография лучше."},
+{t:"Моя брошь старше, чем твоя.",a:["Ma broche est plus ancienne que la tienne","Ma broche est plus ancienne que ta broche","Ma broche est plus vieille que la tienne","Ma broche est plus vieille que ta broche"],w:"broche женского рода: ancienne. «Твоя» без существительного: la tienne; можно повторить ta broche."}]},
+
+{lv:"A2",t:"Планы на будущее",fr:"Le futur simple",goal:"Расскажешь о планах и поставишь условие",
+g:[
+{p:"Простое будущее складывается из <b>начальной формы и окончаний, похожих на формы avoir</b>. У глаголов на -re конечная e выпадает: vendre → je vendrai."},
+{tb:[["Кто","Окончание","parler"],["je","-ai","parlerai"],["tu","-as","parleras"],["il / elle / on","-a","parlera"],["nous","-ons","parlerons"],["vous","-ez","parlerez"],["ils / elles","-ont","parleront"]]},
+{p:"<b>Особые корни.</b> Окончания те же, корень запоминаем:"},
+{tb:[["Глагол","Будущее","Глагол","Будущее"],["être","je <b>ser</b>ai","avoir","j'<b>aur</b>ai"],["aller","j'<b>ir</b>ai","faire","je <b>fer</b>ai"],["venir","je <b>viendr</b>ai","voir","je <b>verr</b>ai"],["pouvoir","je <b>pourr</b>ai","devoir","je <b>devr</b>ai"],["vouloir","je <b>voudr</b>ai","savoir","je <b>saur</b>ai"]]},
+{p:"<b>После quand, «когда», тоже будущее,</b> как в русском: quand je serai à Paris, je t'appellerai."},
+{p:"<b>После si, «если», будущее нельзя.</b> Там настоящее: si j'<b>ai</b> le temps, je viendrai, «если будет время, приду»."},
+{e:[["Un jour, je parlerai bien français.","Однажды я буду хорошо говорить по-французски."],["Nous irons à Paris au printemps.","Весной мы поедем в Париж."],["S'il fait beau, on se promènera.","Если будет хорошая погода, мы погуляем."],["Quand tu arriveras, appelle-moi.","Когда приедешь, позвони мне."]]},
+{n:"Je vais acheter говорят о том, что уже решено или вот-вот случится. J'achèterai звучит как обещание, прогноз, более далёкое будущее. В разговоре они часто взаимозаменяемы."}],
+dlg:[["A","Tu seras à Paris en avril ?","Ты будешь в Париже в апреле?"],["B","Oui, si je trouve un billet pas cher.","Да, если найду недорогой билет."],["A","Alors on ira ensemble au musée !","Тогда сходим вместе в музей!"],["B","Avec plaisir ! Je t'appellerai.","С удовольствием! Я тебе позвоню."]],
+v:[["le printemps","весна"],["l'été (m)","лето"],["ensemble","вместе"],["le billet","билет; купюра"],["avec plaisir","с удовольствием"],["se promener","гулять"],["si","если"],["bientôt","скоро"],["l'avenir (m)","будущее"]],
+ex:[
+{f:"Je ___ français un jour.",a:["parlerai"],h:"parler",ru:"Однажды я буду говорить по-французски.",w:"parler + -ai."},
+{f:"Nous ___ à Paris au printemps prochain.",a:["irons"],h:"aller",ru:"Следующей весной мы поедем в Париж.",w:"aller → ir-."},
+{f:"Demain, elle ___ contente.",a:["sera"],h:"être",ru:"Завтра она будет рада.",w:"être → ser-."},
+{c:"Si tu ___ demain, on ira au musée.",o:["viens","viendras","viendrais","venir"],w:"После si, «если», настоящее время, хотя по-русски будущее."},
+{c:"Quand je ___ à Londres, je t'appellerai.",o:["serai","suis","étais","serais"],w:"После quand о будущем нужно будущее."},
+{f:"Ils ___ la maison l'année prochaine.",a:["vendront"],h:"vendre",ru:"Они продадут дом в следующем году.",w:"e выпадает: vendr- + -ont."},
+{c:"Vous ___ une réponse lundi.",o:["aurez","avrez","avoirez","serez"],w:"avoir → aur-."},
+{b:"S'il fait beau on se promènera",z:"S'il fait beau, on se promènera.",ru:"Если будет хорошая погода, мы погуляем.",x:["fera"]},
+{d:"Je viendrai avec plaisir.",ru:"Приду с удовольствием."},
+{t:"Завтра я увижу клиента.",a:["Demain, je verrai le client","Je verrai le client demain","Demain je verrai un client","Je verrai un client demain"],w:"voir → verr-: je verrai."}]}
+);
+L.push(
+{lv:"B1",t:"Туда, об этом: y и en",fr:"Y et en",goal:"Заговоришь короче и естественнее",
+g:[
+{p:"Два маленьких слова, которые французы вставляют постоянно. Оба стоят <b>перед глаголом</b>."},
+{p:"<b>Y заменяет место или «à + вещь».</b> Tu vas à Paris ? – Oui, j'<b>y</b> vais demain. Tu penses à la vente ? – Oui, j'<b>y</b> pense."},
+{p:"<b>En заменяет «de + что-то»</b> и количество. Tu veux du thé ? – Oui, j'<b>en</b> veux. Il parle de son travail ? – Oui, il <b>en</b> parle."},
+{p:"<b>Число остаётся после глагола:</b> tu as des bagues ? – J'<b>en</b> ai <b>trois</b>, «у меня их три». По-русски «их» можно пропустить, по-французски en обязателен."},
+{tb:[["Фраза с à или de","Замена"],["Je vais <b>au musée</b>.","J'<b>y</b> vais."],["Je réponds <b>à la lettre</b>.","J'<b>y</b> réponds."],["Je bois <b>du café</b>.","J'<b>en</b> bois."],["J'ai besoin <b>de ce livre</b>.","J'<b>en</b> ai besoin."],["J'ai deux <b>chats</b>.","J'<b>en</b> ai deux."]]},
+{p:"<b>Люди отдельно:</b> о человеке после à говорят lui или à lui, после de говорят de lui, d'elle. Je parle <b>d'elle</b>, «я говорю о ней»."},
+{e:[["On y va !","Пошли!"],["J'en ai besoin.","Мне это нужно."],["Il n'y en a plus.","Больше нет, закончилось."],["J'y pense souvent.","Я часто об этом думаю."],["Je n'en sais rien.","Понятия не имею."]]}],
+dlg:[["A","Tu vas à la vente de jeudi ?","Идёшь на аукцион в четверг?"],["B","Oui, j'y vais avec Paul. Il cherche des montres.","Да, иду с Полем. Он ищет часы."],["A","Mais il en a déjà dix !","Но у него их уже десять!"],["B","Il en a douze. Et il en veut encore une !","Двенадцать. И хочет ещё одни!"]],
+v:[["penser à","думать о"],["répondre à","отвечать на"],["avoir envie de","хотеться"],["ne … plus","больше не"],["ne … rien","ничего"],["encore","ещё"],["le travail","работа"],["on y va","пошли, поехали"],["jeudi","четверг"]],
+ex:[
+{c:"Tu vas à Paris ? – Oui, j'___ vais.",o:["y","en","la","lui"],w:"Место: y."},
+{c:"Vous voulez du café ? – Oui, j'___ veux bien.",o:["en","y","le","lui"],w:"du café = de + вещь: en."},
+{f:"Tu as des frères ? – Oui, j'___ ai deux.",a:["en"],ru:"У тебя есть братья? – Да, у меня их двое.",w:"Есть число, значит, нужен en."},
+{f:"Il pense à son voyage ? – Oui, il ___ pense.",a:["y"],ru:"Он думает о поездке? – Да, думает.",w:"penser à + вещь: y."},
+{c:"Tu as besoin de la loupe ? – Oui, ___ .",o:["j'en ai besoin","j'y ai besoin","je la besoin","j'ai en besoin"],w:"avoir besoin de → en, и он стоит перед глаголом."},
+{b:"Il n'y en a plus",ru:"Больше нет, закончилось.",x:["de"],w:"Порядок: ne + y + en + глагол."},
+{c:"Tu parles de Marie ? – Oui, je parle ___ .",o:["d'elle","en","y","lui"],w:"О человеке говорят d'elle, de lui."},
+{c:"Combien de lots voulez-vous ? – J'en veux ___ .",o:["trois","de trois","les trois lots","trois lots"],w:"en уже заменил слово lots, остаётся только число."},
+{d:"J'y pense souvent.",ru:"Я часто об этом думаю."},
+{t:"У меня их три.",a:["J'en ai trois"],w:"en + число."}]},
+
+{lv:"B1",t:"Который: qui, que, où, dont",fr:"Les pronoms relatifs",goal:"Соединишь две простые фразы в одну взрослую",
+g:[
+{p:"По-русски «который» меняется по падежам. По-французски выбирают слово по его роли во второй части фразы."},
+{tb:[["Слово","Роль","Пример"],["<b>qui</b>","делает действие; дальше сразу глагол","la dame <b>qui</b> vend la bague"],["<b>que</b>","на него направлено действие; дальше кто-то","la bague <b>que</b> je vends"],["<b>où</b>","место или время","la ville <b>où</b> je suis née"],["<b>dont</b>","заменяет «de + …»","le livre <b>dont</b> je parle"]]},
+{p:"<b>Быстрая проверка.</b> После слова сразу глагол? Чаще всего нужен qui. После слова стоит je, tu, il или имя? Чаще всего que. Перед гласной que → qu', а qui не сокращается никогда."},
+{p:"<b>Dont</b> нужен, когда глагол требует de: parler <b>de</b>, avoir besoin <b>de</b>, avoir envie <b>de</b>. Он же переводит «чей»: un objet <b>dont</b> l'origine est inconnue, «предмет, происхождение которого неизвестно»."},
+{p:"<b>Ce qui, ce que, ce dont</b> значат «то, что»: je comprends ce que vous dites, «я понимаю то, что вы говорите»."},
+{e:[["C'est l'expert qui a vu la broche.","Это эксперт, который видел брошь."],["La montre que j'ai achetée est suisse.","Часы, которые я купила, швейцарские."],["Voici l'atelier où il travaillait.","Вот мастерская, где он работал."],["C'est l'outil dont j'ai besoin.","Это инструмент, который мне нужен."],["Dites-moi ce que vous voyez.","Скажите мне, что вы видите."]]}],
+dlg:[["A","Quel est l'objet dont tout le monde parle ?","О какой вещи все говорят?"],["B","C'est la boîte qui est dans la vitrine.","О шкатулке, которая в витрине."],["A","Celle que tu as photographiée ?","О той, которую ты сфотографировала?"],["B","Oui ! Elle vient d'une ville où j'ai habité.","Да! Она из города, где я жила."]],
+v:[["l'atelier (m)","мастерская"],["l'outil (m)","инструмент"],["l'origine (f)","происхождение"],["inconnu, inconnue","неизвестный"],["la ville","город"],["le livre","книга"],["l'objet (m)","предмет"],["tout le monde","все"],["celui, celle","тот, та"]],
+ex:[
+{c:"La femme ___ parle est experte.",o:["qui","que","dont","où"],w:"Дальше сразу глагол, женщина говорит сама: qui."},
+{c:"Le collier ___ tu portes est superbe.",o:["que","qui","dont","où"],w:"Дальше tu; носят его: que."},
+{c:"C'est la ville ___ je suis née.",o:["où","que","qui","dont"],w:"Место: où."},
+{c:"Voici le livre ___ je t'ai parlé.",o:["dont","que","qui","où"],w:"parler de → dont."},
+{f:"C'est l'outil ___ j'ai besoin.",a:["dont"],ru:"Это инструмент, который мне нужен.",w:"avoir besoin de → dont."},
+{f:"Les bijoux ___ elle vend sont anciens.",a:["qu'"],ru:"Украшения, которые она продаёт, старинные.",w:"que перед гласной → qu'."},
+{b:"C'est un objet dont l'origine est inconnue",ru:"Это предмет, происхождение которого неизвестно.",x:["que"]},
+{c:"Je ne comprends pas ___ vous dites.",o:["ce que","que","ce qui","quoi"],w:"«То, что вы говорите»: ce que."},
+{d:"Voici l'atelier où il travaillait.",ru:"Вот мастерская, где он работал."},
+{t:"Книга, которую я читаю, интересная.",a:["Le livre que je lis est intéressant"],w:"livre мужского рода: intéressant. Я читаю книгу: que."}]},
+
+{lv:"B1",t:"Я бы хотела",fr:"Le conditionnel",goal:"Вежливо попросишь и порассуждаешь «если бы»",
+g:[
+{p:"Соответствует русскому «бы». Собирается из двух знакомых кусочков: <b>корень будущего + окончания imparfait</b>."},
+{tb:[["Кто","parler","être","avoir"],["je","parler<b>ais</b>","serais","aurais"],["tu","parler<b>ais</b>","serais","aurais"],["il / elle","parler<b>ait</b>","serait","aurait"],["nous","parler<b>ions</b>","serions","aurions"],["vous","parler<b>iez</b>","seriez","auriez"],["ils / elles","parler<b>aient</b>","seraient","auraient"]]},
+{p:"<b>Вежливость.</b> Je voudrais, «я бы хотела»; pourriez-vous, «не могли бы вы»; j'aimerais, «мне бы хотелось»; vous devriez, «вам бы следовало»."},
+{p:"<b>Если бы.</b> По-русски «бы» дважды: если <b>бы</b> у меня были деньги, я <b>бы</b> купила. По-французски после si стоит imparfait, а conditionnel только во второй части."},
+{tb:[["Условие","После si","Вторая часть"],["реальное","si j'<b>ai</b> le temps (настоящее)","je <b>viendrai</b> (будущее)"],["воображаемое","si j'<b>avais</b> le temps (imparfait)","je <b>viendrais</b> (conditionnel)"]]},
+{p:"<b>Осторожное утверждение.</b> В новостях и каталогах conditionnel значит «предположительно»: la broche <b>serait</b> russe, «брошь, по-видимому, русская». Тебе эта форма пригодится при атрибуции."},
+{e:[["Pourriez-vous m'envoyer des photos ?","Не могли бы вы прислать мне фотографии?"],["Si j'avais le temps, je lirais davantage.","Будь у меня время, я бы читала больше."],["J'aimerais visiter l'atelier.","Мне бы хотелось посетить мастерскую."],["Cette boîte serait de Fabergé.","Эта шкатулка, предположительно, работы Фаберже."]]}],
+dlg:[["A","Si tu gagnais au loto, qu'est-ce que tu ferais ?","Если бы ты выиграла в лотерею, что бы сделала?"],["B","J'achèterais un petit appartement à Paris.","Купила бы маленькую квартиру в Париже."],["A","Tu quitterais Londres ?","Уехала бы из Лондона?"],["B","Non, mais je viendrais tous les week-ends !","Нет, но приезжала бы каждые выходные!"]],
+v:[["j'aimerais","мне бы хотелось"],["pourriez-vous","не могли бы вы"],["envoyer","отправлять"],["gagner","выигрывать; зарабатывать"],["quitter","покидать"],["l'appartement (m)","квартира"],["davantage","больше"],["le conseil","совет"],["à votre place","на вашем месте"]],
+ex:[
+{f:"___-vous m'aider ?",a:["Pourriez"],h:"pouvoir, вежливо",ru:"Не могли бы вы мне помочь?",w:"pouvoir → pourr- + -iez."},
+{f:"J'___ visiter Versailles.",a:["aimerais"],h:"aimer",ru:"Мне бы хотелось посетить Версаль.",w:"aimer + -ais."},
+{c:"Si j'___ riche, je voyagerais.",o:["étais","serais","serai","suis"],w:"После si воображаемое условие стоит в imparfait."},
+{c:"Si nous avions le temps, nous ___ au musée.",o:["irions","irons","allions","allons"],w:"Вторая часть: conditionnel, ir- + -ions."},
+{c:"Si tu viens, elle ___ contente.",o:["sera","serait","était","soit"],w:"Реальное условие: настоящее + будущее."},
+{f:"À votre place, je ___ au spécialiste.",a:["parlerais"],h:"parler",ru:"На вашем месте я бы поговорила со специалистом.",w:"Совет «на вашем месте» всегда в conditionnel."},
+{c:"<i lang=fr>La broche serait russe.</i> Что это значит в каталоге?",o:["Брошь предположительно русская.","Брошь точно русская.","Брошь станет русской.","Брошь была русской."],w:"Conditionnel снимает категоричность: автор не ручается за сведение."},
+{b:"Pourriez-vous m'envoyer des photos",ru:"Не могли бы вы прислать мне фотографии?",x:["pouvez"]},
+{d:"J'aimerais visiter l'atelier.",ru:"Мне бы хотелось посетить мастерскую."},
+{t:"Если бы у меня были деньги, я бы купила эту брошь.",a:["Si j'avais de l'argent, j'achèterais cette broche","J'achèterais cette broche si j'avais de l'argent","Si j'avais l'argent j'achèterais cette broche"],w:"si + avais, вторая часть achèterais."}]},
+
+{lv:"B1",t:"Нужно, чтобы…",fr:"Le subjonctif",goal:"Выразишь желание, необходимость и сомнение",
+g:[
+{p:"Subjonctif появляется после que, когда говорим не о факте, а об отношении к нему: нужно, хочу, боюсь, сомневаюсь. По-русски это часто «чтобы»."},
+{p:"<b>Как построить.</b> Возьми форму ils в настоящем, убери -ent, добавь окончания. Ils vend<b>ent</b> → que je vend<b>e</b>. Формы nous и vous совпадают с imparfait."},
+{tb:[["Кто","vendre","finir","être","avoir"],["que je","vende","finisse","sois","aie"],["que tu","vendes","finisses","sois","aies"],["qu'il / elle","vende","finisse","soit","ait"],["que nous","vendions","finissions","soyons","ayons"],["que vous","vendiez","finissiez","soyez","ayez"],["qu'ils / elles","vendent","finissent","soient","aient"]]},
+{p:"<b>Ещё пять частых:</b> faire → que je fasse; pouvoir → que je puisse; savoir → que je sache; aller → que j'aille; vouloir → que je veuille."},
+{tb:[["Нужен subjonctif","Не нужен"],["il faut que, нужно чтобы","je pense que, я думаю что"],["je veux que, хочу чтобы","je sais que, я знаю что"],["je suis contente que, рада что","il est certain que, несомненно что"],["je doute que, сомневаюсь что","j'espère que, надеюсь что"],["pour que, чтобы","parce que, потому что"],["bien que, хотя","après que, после того как"]]},
+{p:"<b>Если человек один и тот же, que не нужен:</b> je veux partir, «я хочу уйти». Но je veux que <b>tu partes</b>, «хочу, чтобы ты ушёл»."},
+{e:[["Il faut que je parte.","Мне надо идти."],["Je veux que tu viennes.","Я хочу, чтобы ты пришла."],["Je doute qu'il soit authentique.","Я сомневаюсь, что он подлинный."],["Bien que la pierre soit petite, elle est belle.","Хотя камень маленький, он красивый."]]}],
+dlg:[["A","Il faut que nous envoyions le rapport ce soir.","Нам нужно отправить отчёт сегодня вечером."],["B","Je doute que ce soit possible.","Сомневаюсь, что это возможно."],["A","Pourquoi ?","Почему?"],["B","Il faut que l'expert voie les poinçons.","Нужно, чтобы эксперт увидел клейма."]],
+v:[["il faut que","нужно, чтобы"],["douter","сомневаться"],["espérer","надеяться"],["bien que","хотя"],["pour que","чтобы"],["authentique","подлинный"],["le rapport","отчёт"],["le poinçon","клеймо"],["possible","возможный"]],
+ex:[
+{f:"Il faut que tu ___ prudente.",a:["sois"],h:"être",ru:"Тебе нужно быть осторожной.",w:"être → que tu sois."},
+{f:"Je veux qu'il ___ demain.",a:["vienne"],h:"venir",ru:"Я хочу, чтобы он пришёл завтра.",w:"ils viennent → qu'il vienne."},
+{c:"Je pense qu'il ___ raison.",o:["a","ait","aie","soit"],w:"je pense que в утверждении: обычное настоящее."},
+{c:"Je doute que la date ___ exacte.",o:["soit","est","sera","sois"],w:"Сомнение: subjonctif."},
+{f:"Il faut que je ___ une photo.",a:["fasse"],h:"faire",ru:"Мне нужно сделать фотографию.",w:"faire → que je fasse."},
+{c:"___ la bague soit petite, elle est chère.",o:["Bien que","Parce que","Je sais que","Après que"],w:"Хотя = bien que, и после него subjonctif: soit."},
+{c:"Я хочу уйти.",o:["Je veux partir.","Je veux que je parte.","Je veux que partir.","Je veux de partir."],w:"Человек один и тот же: просто начальная форма."},
+{b:"Il faut que nous finissions ce rapport",ru:"Нам нужно закончить этот отчёт.",x:["finissons"]},
+{d:"Je veux que tu viennes.",ru:"Я хочу, чтобы ты пришла."},
+{t:"Мне нужно, чтобы вы подписали.",a:["Il faut que vous signiez","J'ai besoin que vous signiez"],w:"signer → que vous signiez."}]},
+
+{lv:"B1",t:"Описание украшения",fr:"Décrire un bijou",goal:"Прочитаешь описание лота на французском аукционе",
+g:[
+{p:"Во французских каталогах фраза обычно без глагола: предмет, материал, техника, камни, работа, период, вес, состояние. Главную работу делают <b>причастия</b>, и они согласуются с предметом."},
+{e:[["Broche en or jaune et argent, sertie de diamants.","Брошь из жёлтого золота и серебра, с бриллиантами."],["Travail russe vers 1900.","Русская работа, около 1900 года."],["Poids brut : 12,4 g.","Вес брутто: 12,4 г."],["Petits manques à l'émail.","Мелкие утраты эмали."]]},
+{tb:[["Причастие","Значение"],["orné(e) de","украшенный"],["serti(e) de","с закреплёнными камнями"],["gravé(e)","гравированный"],["émaillé(e)","покрытый эмалью"],["signé(e)","подписанный"],["daté(e)","датированный"],["attribué(e) à","приписываемый"]]},
+{p:"<b>Пассив</b> = être + причастие + par: la broche <b>a été vendue par</b> Drouot, «брошь была продана в Друо». Причастие согласуется: vendu<b>e</b>."},
+{p:"<b>En и de.</b> Материал чаще называют через en: une boîte en or. Украшение, камни идут через de: ornée d'un saphir."},
+{tb:[["Сокращение","Полностью","Перевод"],["vers 1880","","около 1880 года"],["fin XIX<sup>e</sup>","fin du dix-neuvième siècle","конец XIX века"],["PB","poids brut","вес брутто"],["TDD","tour de doigt","размер кольца"],["accidents, manques","","повреждения, утраты"]]},
+{n:"Occasion, «случай» и «подержанная вещь»: une montre d'occasion, «часы, бывшие в употреблении». А original чаще значит «необычный», подлинность выражают через authentique или d'époque."}],
+dlg:[["A","Pouvez-vous me décrire la pièce ?","Можете описать мне вещь?"],["B","C'est une broche en or, ornée d'un saphir ovale.","Это золотая брошь с овальным сапфиром."],["A","Elle est signée ?","Она подписана?"],["B","Non, mais elle porte un poinçon russe.","Нет, но на ней русское клеймо."]],
+v:[["orné de","украшенный (чем)"],["serti de","с закреплёнными (камнями)"],["le poids brut","вес брутто"],["le siècle","век"],["le diamant","бриллиант, алмаз"],["le manque","утрата; нехватка"],["l'époque (f)","эпоха"],["vers","около (о дате); по направлению к"],["l'écrin (m)","футляр для украшения"]],
+ex:[
+{f:"une broche ___ d'un saphir",a:["ornée"],h:"orner",x:1,ru:"брошь, украшенная сапфиром",w:"broche женского рода: ornée."},
+{c:"un bracelet ___ de diamants",o:["serti","sertie","sertis","sertir"],w:"bracelet мужского рода, один: serti."},
+{c:"une boîte ___ or",o:["en","par","à","sur"],w:"Материал: en or, en argent, en émail."},
+{c:"La bague a été ___ hier.",o:["vendue","vendu","vendre","vendues"],w:"Пассив с être: согласуем с bague, vendue."},
+{f:"Travail français ___ 1880.",a:["vers"],ru:"Французская работа, около 1880 года.",w:"vers + год = около."},
+{c:"<i lang=fr>PB : 8,2 g</i> – это…",o:["вес брутто","вес камней","проба золота","размер кольца"],w:"poids brut: общий вес вместе с камнями."},
+{c:"<i lang=fr>Petits manques à l'émail</i> означает:",o:["мелкие утраты эмали","тонкий слой эмали","мало эмали по замыслу","эмаль без дефектов"],w:"manque в описании состояния: утрата."},
+{b:"La broche est attribuée à un atelier russe",ru:"Брошь приписывают русской мастерской.",x:["attribué"]},
+{d:"Elle porte un poinçon russe.",ru:"На ней русское клеймо."},
+{t:"Золотая брошь, украшенная бриллиантами.",a:["Broche en or ornée de diamants","Une broche en or ornée de diamants","Broche en or sertie de diamants","Une broche en or sertie de diamants","Broche d'or ornée de diamants"],w:"en or + ornée или sertie de diamants. Бриллианты закреплены, поэтому sertie точнее."}]},
+
+{lv:"B1",t:"Он сказал, что…",fr:"Le discours indirect",goal:"Перескажешь чужие слова и историю вещи",
+g:[
+{p:"<b>Plus-que-parfait</b> говорит о том, что случилось ещё раньше другого прошлого события. Это avoir или être в imparfait + причастие."},
+{e:[["Quand je suis arrivée, la vente avait commencé.","Когда я пришла, аукцион уже начался."],["Il avait perdu l'écrin.","Он потерял футляр (ещё до этого)."],["Elle était déjà partie.","Она уже ушла."]]},
+{p:"<b>Косвенная речь.</b> По-русски время не меняется: он сказал, что <b>продаёт</b> кольцо. По-французски после прошедшего глагола время сдвигается назад."},
+{tb:[["Прямая речь","После «il a dit que»"],["Je <b>vends</b> la bague. (настоящее)","…qu'il <b>vendait</b> la bague (imparfait)"],["J'<b>ai vendu</b> la bague. (passé composé)","…qu'il <b>avait vendu</b> la bague (plus-que-parfait)"],["Je <b>vendrai</b> la bague. (будущее)","…qu'il <b>vendrait</b> la bague (conditionnel)"]]},
+{p:"<b>Вопрос и просьба.</b> Вопрос «да или нет» вводит si: il a demandé <b>si</b> c'était ancien. Просьбу вводит de + начальная форма: il m'a demandé <b>d'attendre</b>."},
+{p:"<b>Связки для рассказа:</b> d'abord, сначала; ensuite, затем; cependant, однако; donc, следовательно; en effet, действительно; enfin, наконец."},
+{e:[["Le vendeur a dit que la montre était authentique.","Продавец сказал, что часы подлинные."],["Elle m'a demandé si j'avais des photos.","Она спросила, есть ли у меня фотографии."],["Il a promis qu'il enverrait le certificat.","Он пообещал, что пришлёт сертификат."]]}],
+dlg:[["A","Qu'est-ce que le propriétaire a dit ?","Что сказал владелец?"],["B","Il a dit que sa grand-mère avait acheté la broche à Paris.","Что его бабушка купила брошь в Париже."],["A","Il a une facture ?","У него есть счёт?"],["B","Je lui ai demandé. Il a répondu qu'il chercherait.","Я спросила. Он ответил, что поищет."]],
+v:[["le vendeur","продавец"],["le propriétaire","владелец"],["la facture","счёт (документ)"],["promettre","обещать"],["d'abord","сначала"],["ensuite","затем"],["cependant","однако"],["donc","следовательно, значит"],["enfin","наконец"]],
+ex:[
+{f:"Quand je suis arrivée, il ___ déjà parti.",a:["était"],h:"être",ru:"Когда я пришла, он уже ушёл.",w:"partir берёт être: était parti."},
+{c:"Elle a dit qu'elle ___ malade.",o:["était","est été","soit","sera"],w:"Слова «je suis malade» после прошедшего сдвигаются в imparfait."},
+{c:"« Je viendrai. » → Il a dit qu'il ___ .",o:["viendrait","viendra","vienne","venir"],w:"Будущее сдвигается в conditionnel."},
+{c:"« J'ai perdu la facture. » → Il a dit qu'il ___ la facture.",o:["avait perdu","a perdu","perdait","perdrait"],w:"Passé composé сдвигается в plus-que-parfait."},
+{f:"Il m'a demandé ___ la bague était ancienne.",a:["si"],ru:"Он спросил, старинное ли кольцо.",w:"Вопрос «да или нет» вводит si."},
+{c:"Elle m'a demandé ___ .",o:["d'attendre","attendre","que j'attends","si attendre"],w:"Просьба: de + начальная форма."},
+{c:"La broche est belle ; ___ , elle est abîmée.",o:["cependant","donc","en effet","d'abord"],w:"Противопоставление: cependant, «однако»."},
+{b:"Il a dit que la montre était authentique",ru:"Он сказал, что часы подлинные.",x:["soit"]},
+{d:"La vente avait déjà commencé.",ru:"Аукцион уже начался."},
+{t:"Она сказала, что продаёт дом.",a:["Elle a dit qu'elle vendait la maison","Elle a dit qu'elle vendait sa maison","Elle a dit qu'elle vendait une maison"],w:"Русское «продаёт» после a dit становится vendait."}]}
+);
+// [инфинитив, перевод, présent×6, причастие, a|e, корень будущего, subj×6 (если особый)]
+const VR=[
+["être","быть","suis es est sommes êtes sont","été","a","ser","sois sois soit soyons soyez soient"],
+["avoir","иметь","ai as a avons avez ont","eu","a","aur","aie aies ait ayons ayez aient"],
+["aller","идти, ехать","vais vas va allons allez vont","allé","e","ir","aille ailles aille allions alliez aillent"],
+["faire","делать","fais fais fait faisons faites font","fait","a","fer","fasse fasses fasse fassions fassiez fassent"],
+["parler","говорить","parle parles parle parlons parlez parlent","parlé","a","parler"],
+["manger","есть","mange manges mange mangeons mangez mangent","mangé","a","manger"],
+["commencer","начинать","commence commences commence commençons commencez commencent","commencé","a","commencer"],
+["acheter","покупать","achète achètes achète achetons achetez achètent","acheté","a","achèter"],
+["pouvoir","мочь","peux peux peut pouvons pouvez peuvent","pu","a","pourr","puisse puisses puisse puissions puissiez puissent"],
+["vouloir","хотеть","veux veux veut voulons voulez veulent","voulu","a","voudr","veuille veuilles veuille voulions vouliez veuillent"],
+["devoir","быть должным","dois dois doit devons devez doivent","dû","a","devr"],
+["savoir","знать, уметь","sais sais sait savons savez savent","su","a","saur","sache saches sache sachions sachiez sachent"],
+["dire","сказать","dis dis dit disons dites disent","dit","a","dir"],
+["voir","видеть","vois vois voit voyons voyez voient","vu","a","verr"],
+["venir","приходить","viens viens vient venons venez viennent","venu","e","viendr"],
+["prendre","брать","prends prends prend prenons prenez prennent","pris","a","prendr"],
+["mettre","класть, надевать","mets mets met mettons mettez mettent","mis","a","mettr"],
+["finir","заканчивать","finis finis finit finissons finissez finissent","fini","a","finir"],
+["choisir","выбирать","choisis choisis choisit choisissons choisissez choisissent","choisi","a","choisir"],
+["partir","уезжать","pars pars part partons partez partent","parti","e","partir"],
+["sortir","выходить","sors sors sort sortons sortez sortent","sorti","e","sortir"],
+["attendre","ждать","attends attends attend attendons attendez attendent","attendu","a","attendr"],
+["vendre","продавать","vends vends vend vendons vendez vendent","vendu","a","vendr"],
+["écrire","писать","écris écris écrit écrivons écrivez écrivent","écrit","a","écrir"],
+["lire","читать","lis lis lit lisons lisez lisent","lu","a","lir"],
+["connaître","быть знакомым","connais connais connaît connaissons connaissez connaissent","connu","a","connaîtr"],
+["recevoir","получать","reçois reçois reçoit recevons recevez reçoivent","reçu","a","recevr"],
+["ouvrir","открывать","ouvre ouvres ouvre ouvrons ouvrez ouvrent","ouvert","a","ouvrir"]];
+const TN=[["pr","Настоящее","présent","сейчас или вообще"],["pc","Прошедшее, событие","passé composé","что случилось"],["im","Прошедшее, фон","imparfait","что было, что бывало"],["fu","Будущее","futur simple","что будет"],["co","Условное","conditionnel","«бы»"],["su","Сослагательное","subjonctif","после il faut que"]];
+const PR=["je","tu","il","elle","nous","vous","ils","elles"],P6=[0,1,2,2,3,4,5,5];
+const E_IM=["ais","ais","ait","ions","iez","aient"],E_FU=["ai","as","a","ons","ez","ont"],E_SU=["e","es","e","ions","iez","ent"];
+const AV="ai as a avons avez ont".split(" "),ET="suis es est sommes êtes sont".split(" ");
+const vow=s=>/^[aeiouyéèêëàâîïôûùœh]/i.test(s);
+function imp(v,k){const p=v[2].split(" ");let st=v[0]=="être"?"ét":p[3].replace(/ons$/,"");const e=E_IM[k];
+ if(e[0]=="i"){if(/ge$/.test(st))st=st.slice(0,-1);st=st.replace(/ç$/,"c")}return st+e}
+// возвращает {show, ok[]} для глагола v, времени t, лица i (0..7)
+function conj(v,t,i){const k=P6[i],p=v[2].split(" ");let f,ok;
+ if(t=="pr")f=p[k];
+ else if(t=="im")f=imp(v,k);
+ else if(t=="fu")f=v[5]+E_FU[k];
+ else if(t=="co")f=v[5]+E_IM[k];
+ else if(t=="su")f=v[6]?v[6].split(" ")[k]:(k==3||k==4)?imp(v,k):p[5].replace(/ent$/,"")+E_SU[k];
+ else{const x=v[3];if(v[4]=="a")f=AV[k]+" "+x;else{const a=ET[k]+" "+x;
+  ok=i<2?[a+"e",a]:i==2?[a]:i==3?[a+"e"]:i==4?[a+"s",a+"es"]:i==5?[a,a+"e",a+"s",a+"es"]:i==6?[a+"s"]:[a+"es"];f=ok[0]}}
+ ok=ok||[f];let pn=PR[i];if(i==0&&vow(f))pn="j'";
+ if(t=="su")pn=(/^[ie]/.test(PR[i])?"qu'":"que ")+pn;
+ return{f,ok,pn,full:pn+(pn.endsWith("'")?"":" ")+f}}
+// вступительный тест: [номер урока, вопрос, верный, ...]
+const PT=[
+[2,"Nous ___ à Paris.","sommes","êtes","sont","avons"],
+[3,"___ bague est ancienne.","La","Le","L'","Les"],
+[4,"J'___ quarante ans.","ai","suis","as","est"],
+[5,"Je ___ le thé.","n'aime pas","ne pas aime","aime ne pas","pas aime"],
+[6,"une perle ___","blanche","blanc","blancs","blance"],
+[7,"___ ça coûte ?","Combien","Quand","Où","Qui"],
+[8,"Je bois ___ eau.","de l'","du","de la","des"],
+[9,"Nous allons ___ musée.","au","à le","à la","aux"],
+[10,"___ amie s'appelle Claire.","Mon","Ma","Mes","Me"],
+[11,"Ils ___ partir.","veulent","voulent","veut","voulons"],
+[12,"Je ___ à sept heures.","me lève","se lève","lève me","moi lève"],
+[13,"Il a ___ une photo.","pris","prendu","prendre","prend"],
+[14,"Elle ___ partie hier.","est","a","sont","ai"],
+[15,"Je ___ téléphone. (à Marie)","lui","la","le","leur"],
+[16,"Quand j'___ petite, j'aimais lire.","étais","ai été","suis","serai"],
+[17,"Elle parle ___ que moi.","mieux","meilleure","plus bien","bonne"],
+[18,"L'été prochain, nous ___ en France.","irons","allerons","allions","irions"],
+[19,"Tu as des bagues ? – Oui, j'___ ai trois.","en","y","les","la"],
+[20,"Voici le livre ___ je t'ai parlé.","dont","que","qui","où"],
+[21,"Si j'avais le temps, je ___ .","viendrais","viendrai","venais","viens"],
+[22,"Il faut que tu ___ .","viennes","viens","viendras","venir"],
+[23,"La bague a été ___ à Drouot.","vendue","vendu","vendre","vendues"],
+[24,"Hier, il a dit qu'il ___ le lendemain.","viendrait","viendra","vienne","vient"]];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],main=$("#m");
+const KEY="lola-fr-1",DAY=864e5,today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,0)+"-"+String(d.getDate()).padStart(2,0)};
+let S={done:{},err:{},w:{},days:[],start:null,ten:["pr"]};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const ty=s=>String(s).replace(/ ([?!;:»])/g,"\u202f$1").replace(/« /g,"«\u202f");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const plain=s=>s.replace(/<[^>]+>/g,"");
+const pl=(n,a,b,c)=>n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<10||n%100>20)?b:c;
+
+/* ---------- голос ---------- */
+const TTS="speechSynthesis"in window;let VC=null,noFr=!TTS;
+function voices(){if(!TTS)return;const a=speechSynthesis.getVoices();if(!a.length)return;const f=a.filter(v=>/^fr/i.test(v.lang));noFr=!f.length;
+ const sc=v=>(/fr[-_]FR/i.test(v.lang)?4:0)+(/premium|enhanced|natural|улучш/i.test(v.name)?5:0)+(/google|audrey|aur[eé]lie|amelie|thomas|marie/i.test(v.name)?3:0)-(/eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|jacques/i.test(v.name)?3:0);
+ VC=f.sort((x,y)=>sc(y)-sc(x))[0]||null;const n=$("#nov");if(n)n.hidden=!noFr}
+if(TTS){voices();speechSynthesis.onvoiceschanged=voices}
+function say(t,slow){if(!TTS)return;const u=new SpeechSynthesisUtterance(plain(t).replace(/\([^)]*\)/g,"").replace(/…/g," "));u.lang="fr-FR";if(VC)u.voice=VC;u.rate=slow?.55:.88;speechSynthesis.cancel();speechSynthesis.speak(u)}
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
+const au=(t,big)=>`<button class="au${big?" big":""}" data-say="${esc(plain(t))}" aria-label="Послушать">${SPK}</button>`;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say,"slow"in b.dataset)});
+
+/* ---------- узор гильоше ---------- */
+function guil(n,lobes,amp,sw){let d="";for(let k=1;k<=n;k++){const R=k*48/n,a=amp*R/48,ph=k%2?0:Math.PI/lobes;let p="";for(let i=0;i<=lobes*8;i++){const t=i/(lobes*8)*2*Math.PI,r=R+a*Math.cos(lobes*t+ph);p+=(i?"L":"M")+(50+r*Math.cos(t)).toFixed(2)+" "+(50+r*Math.sin(t)).toFixed(2)}d+=p}
+ return`<path d="${d}" fill="none" stroke="currentColor" stroke-width="${sw}"/>`}
+$("#gs").innerHTML=`<symbol id="gm" viewBox="0 0 100 100">${guil(9,16,3,.9)}</symbol><symbol id="gb" viewBox="0 0 100 100">${guil(34,36,1.7,.11)}</symbol>`;
+const med=(t,done)=>`<span class="med${done?" done":""}"><svg aria-hidden="true"><use href="#gm"/></svg><span>${t}</span></span>`;
+
+/* ---------- проверка ответа ---------- */
+const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/œ/g,"oe").replace(/[.,!?;:«»"()…–—]/g," ").replace(/-/g," ").replace(/\s*'\s*/g,"'").replace(/\s+/g," ").trim();
+const dea=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]!=b[j-1]));p=q}return p[b.length]}
+function check(inp,ans,strict){const x=norm(inp),A=ans.map(norm);if(A.includes(x))return"ok";
+ if(A.some(a=>a.endsWith("'")&&a.slice(0,-1)==x))return"ok";
+ if(A.some(a=>dea(a)==dea(x)))return strict?"no":"acc";
+ if(A.some(a=>a.length>9&&lev(dea(a),dea(x))<=2))return"near";return"no"}
+
+/* ---------- экраны ---------- */
+let view="home";
+function nav(){const due=dueCount();document.body.classList.remove("ses");$("header.top").hidden=false;
+ $("nav").innerHTML=[["home","Уроки"],["review","Повторение"],["verbs","Глаголы"],["talk","Разговор"]].map(([k,t])=>`<button data-go="${k}" class="${view==k?"on":""}"${view==k?' aria-current="page"':""}>${t}${k=="review"&&due?`<span class="n">${due>99?"99+":due}</span>`:""}</button>`).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
+function go(v,arg){view=v;if(TTS)speechSynthesis.cancel();document.onkeydown=null;main.className="";({home,review,verbs,talk,lesson,test}[v])(arg);scrollTo(0,0)}
+const nextL=()=>{const st=S.start||0;for(let i=st;i<L.length;i++)if(!S.done[i])return i;for(let i=0;i<st;i++)if(!S.done[i])return i;return-1};
+function mark(){const d=today();if(!S.days.includes(d)){S.days.push(d);S.days=S.days.slice(-60)}save()}
+
+function home(){nav();const nx=nextL(),nd=Object.keys(S.done).length,fresh=S.start===null&&!nd;
+ let wk="",cnt=0;for(let i=6;i>=0;i--){const d=new Date(Date.now()-i*DAY),k=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,0)+"-"+String(d.getDate()).padStart(2,0),on=S.days.includes(k);cnt+=on;wk+=`<i class="${on?"on":""}"></i>`}
+ const ln={A1:["С нуля","Чтение, знакомство, кафе, семья, первые вопросы"],A2:["Увереннее","Прошлое, будущее, сравнения, распорядок дня"],B1:["Свободнее","Сложные фразы, вежливость, сомнение, язык каталогов"]};
+ main.innerHTML=`<div class="wrap"><section class="hero"><svg class="gu" aria-hidden="true"><use href="#gb"/></svg><div>${
+ fresh?`<h1 lang="fr">${ty("Bonjour, Lola !")}</h1><p>Начни с короткого теста: он подскажет, с какого урока идти. Если французского никогда не было, сразу открывай первый урок.</p><div class="row"><button class="btn g" data-go="test">Пройти тест</button><button class="btn o" data-l="0">Начать с нуля</button></div>`
+ :nx<0?`<h1 lang="fr">${ty("Félicitations, Lola !")}</h1><p>Все 24 урока пройдены. Теперь главное – повторять и разговаривать.</p><div class="row"><button class="btn g" data-go="talk">К разговору</button><button class="btn o" data-go="review">Повторить</button></div>`
+ :`<h1>${L[nx].t}</h1><p>Урок ${nx+1}. ${L[nx].goal}.</p><div class="row"><button class="btn g" data-l="${nx}">${nd?"Продолжить":"Начать урок"}</button>${dueCount()?`<button class="btn o" data-go="review">Сначала повторить</button>`:""}</div>`}
+ ${S.days.length?`<div class="week">${wk}<span>${cnt} ${pl(cnt,"день","дня","дней")} занятий за неделю</span></div>`:""}</div></section>
+ <div class="note" id="nov" ${noFr?"":"hidden"}><b>В этом браузере нет французского голоса.</b> На Mac: Системные настройки → Универсальный доступ → Устный контент → Системный голос, там пункт «Настроить» или «Управлять голосами». Добавь французский голос Thomas или Audrey и открой сайт заново. Без голоса упражнения на слух пропускаются.</div>
+ ${["A1","A2","B1"].map(v=>`<section class="lvl l${v}"><h2>${ln[v][0]}, ${v}</h2><p>${ln[v][1]}</p><div class="grid">${L.map((x,i)=>x.lv!=v?"":`<button class="les${i==nx&&!fresh?" now":""}" data-l="${i}">${med(i+1,S.done[i])}<span><b>${x.t}</b><span lang="fr">${ty(x.fr)}</span>${S.done[i]?`<em>Пройден, лучший результат ${S.done[i].b}%</em>`:""}</span></button>`).join("")}</div></section>`).join("")}
+ <footer class="foot">Прогресс хранится только в этом браузере.<div class="row"><button class="lnk" id="mv">Перенести на другое устройство</button><button class="lnk" data-go="test">Пройти тест ${fresh?"":"заново"}</button><button class="lnk" id="rs">Сбросить прогресс</button></div><div id="mvb"></div></footer></div>`;
+ $$("[data-l]").forEach(b=>b.onclick=()=>go("lesson",+b.dataset.l));
+ $("#mv").onclick=()=>{const u=location.href.split("#")[0]+"#p="+btoa(unescape(encodeURIComponent(JSON.stringify(S))));$("#mvb").innerHTML=`<p>Открой эту ссылку на телефоне или другом компьютере: прогресс появится там.</p><input class="in" style="font:15px var(--san)" readonly aria-label="Ссылка с прогрессом"><div class="act"><button class="btn o">Скопировать ссылку</button></div>`;const f=$("#mvb input");f.value=u;$("#mvb button").onclick=e=>copy(u,f,e.target)};
+ $("#rs").onclick=()=>{$("#mvb").innerHTML=`<p>Стереть пройденные уроки, слова и ошибки?</p><div class="act"><button class="btn o" id="ry">Да, стереть</button><button class="btn" id="rn">Оставить</button></div>`;$("#ry").onclick=()=>{S={done:{},err:{},w:{},days:[],start:null,ten:["pr"]};save();go("home")};$("#rn").onclick=()=>$("#mvb").innerHTML=""}}
+function copy(t,f,b){const ok=()=>{const o=b.textContent;b.textContent="Скопировано";setTimeout(()=>b.textContent=o,1800)};const old=()=>{f.focus();f.select();try{document.execCommand("copy")&&ok()}catch(e){}};navigator.clipboard?navigator.clipboard.writeText(t).then(ok,old):old()}
+
+const exl=(a)=>`<ul class="ex">${a.map(([f,r])=>`<li>${au(f)}<div><span lang="fr">${ty(f)}</span><span class="r">${ty(r)}</span></div></li>`).join("")}</ul>`;
+const tbl=t=>`<div class="tw"><table><tr>${t[0].map(c=>`<th>${ty(c)}</th>`).join("")}</tr>${t.slice(1).map(r=>`<tr>${r.map(c=>`<td>${ty(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;
+function lesson(i,step=0){nav();const x=L[i];main.className="l"+x.lv;const tabs=["Правило","Диалог","Слова","Упражнения"];
+ main.innerHTML=`<div class="page"><h1>${x.t}</h1><p class="lead">Урок ${i+1}, ${x.lv}. ${x.goal}.</p><div class="steps">${tabs.map((t,k)=>`<button class="${k==step?"on":""}">${t}</button>`).join("")}</div><div id="b"></div></div>`;
+ const b=$("#b");$$(".steps button").forEach((e,k)=>e.onclick=()=>k==3?exStart(i):go2(k));const go2=k=>{lesson(i,k);scrollTo(0,0)};
+ if(step==0)b.innerHTML=`<div class="gr">${x.g.map(o=>o.p?`<p>${ty(o.p)}</p>`:o.tb?tbl(o.tb):o.e?exl(o.e):`<p class="nt">${ty(o.n)}</p>`).join("")}</div>`;
+ if(step==1){b.innerHTML=`<p>Послушай, прочитай вслух за двоих, потом открой перевод.</p><ul class="ex">${x.dlg.map(([w,f,r])=>`<li>${au(f)}<div><span lang="fr">– ${ty(f)}</span><span class="r" hidden>${ty(r)}</span></div></li>`).join("")}</ul><div class="act"><button class="btn o" id="tr">Показать перевод</button></div>`;$("#tr").onclick=e=>{const h=$(".r",b).hidden;$$(".r",b).forEach(s=>s.hidden=!h);e.target.textContent=h?"Скрыть перевод":"Показать перевод"}}
+ if(step==2)b.innerHTML=`<p>После урока эти слова придут в «Повторение».</p><div class="wc">${x.v.map(w=>exl([w])).join("")}</div>`;
+ b.insertAdjacentHTML("beforeend",`<div class="act"><button class="btn" id="nx">${["Дальше: диалог","Дальше: слова","К упражнениям"][step]}</button></div>`);
+ $("#nx").onclick=()=>step==2?exStart(i):go2(step+1)}
+
+/* ---------- занятие: очередь упражнений ---------- */
+const kindOf=e=>e.c?"c":e.l?"l":e.f?"f":e.b?"b":e.d?"d":e.t?"t":e.m?"m":e.s?"s":e.vb?"vb":"";
+function exStart(i){const x=L[i],q=x.ex.map((e,k)=>({e,id:i+"-"+k,lv:x.lv}));q.splice(3,0,{e:{m:sh(x.v).slice(0,5)},lv:x.lv});
+ const sp=x.g.flatMap(o=>o.e||[]).filter(a=>plain(a[0]).length<48);if(!noFr&&sp.length)q.push({e:{s:sh(sp)[0]},lv:x.lv});
+ session(q,{lv:x.lv,exit:()=>go("lesson",i),end:(r)=>{const p=Math.round(r.ok/r.all*100),first=!S.done[i];S.done[i]={b:Math.max(p,(S.done[i]||{}).b||0),d:today()};
+  if(first)x.v.forEach((w,k)=>{const id=i+"-"+k;if(!S.w[id])S.w[id]={b:0,d:Date.now()+DAY*.6}});mark();
+  const n=nextL();finish(r,{lv:x.lv,big:p+"%",h:p>=90?"Très bien !":p>=70?"Bien !":"Урок пройден",p:p>=70?`С первого раза верно ${r.ok} из ${r.all}. Слова урока завтра придут в повторение.`:`С первого раза верно ${r.ok} из ${r.all}. Перечитай правило и пройди упражнения ещё раз: сразу станет легче.`,
+   btn:[p<70?["Перечитать правило",()=>go("lesson",i)]:n>=0?["Следующий урок",()=>go("lesson",n)]:["К урокам",()=>go("home")],["К урокам",()=>go("home")]]})}})}
+function finish(r,o){document.body.classList.remove("ses");nav();main.className="l"+o.lv;main.innerHTML=`<div class="page cen">${med(o.big,1)}<h1>${ty(o.h)}</h1><p class="lead">${o.p}</p><div class="act"></div>${r.bad.length?`<h2 class="s" style="text-align:left">Где были ошибки</h2><ul class="rv">${r.bad.map(b=>`<li><span class="big" lang="fr">${ty(b.a)}</span><br>${ty(b.w||"")}</li>`).join("")}</ul>`:""}</div>`;
+ const seen={};o.btn.forEach(([t,f],k)=>{if(seen[t])return;seen[t]=1;const b=document.createElement("button");b.className="btn"+(k?" o":"");b.textContent=t;b.onclick=f;$(".act").append(b)});scrollTo(0,0);$(".act .btn").focus({preventScroll:true})}
+function session(q,o){view="ses";document.body.classList.add("ses");$("header.top").hidden=true;main.className="l"+o.lv;
+ const R={ok:0,all:0,bad:[]};let n=0;const tot=()=>q.length;
+ main.innerHTML=`<div class="sbar"><button class="x" aria-label="Закрыть">×</button><div class="pb"><i style="width:0"></i></div></div><div class="page q" aria-live="polite"></div>`;$(".x").onclick=()=>o.exit();const box=$(".q");
+ function next(){if(TTS)speechSynthesis.cancel();document.onkeydown=null;if(n>=tot()){o.end(R);return}const it=q[n++];$(".pb i").style.width=(n-1)/tot()*100+"%";if(noFr&&/^[ld]$/.test(kindOf(it.e))){next();return}if(o.lvl)main.className="l"+it.lv;scrollTo(0,0);show(it)}
+ // ok: true/false; a: правильный ответ; w: пояснение
+ function done(it,ok,a,w,opt={}){const again=it.again;if(!opt.skip){if(!again){R.all++;if(ok)R.ok++;else R.bad.push({a,w})}
+   if(it.id){if(!ok)S.err[it.id]={n:2};else if(it.rev&&S.err[it.id]&&!again){if(--S.err[it.id].n<=0)delete S.err[it.id]}}
+   if(it.word&&!again){const z=S.w[it.word]||{b:0};z.b=ok?Math.min(z.b+1,6):0;z.d=Date.now()+(ok?[.6,1.6,3.6,7.6,16,35,90][z.b]:.02)*DAY;S.w[it.word]=z}
+   save();if(!ok&&!again)q.push({...it,again:1})}
+  const f=document.createElement("div");f.className="fb"+(ok?opt.mid?" mid":"":" no");
+  f.innerHTML=`<h3>${opt.h||(ok?["Верно","Точно","Правильно"][Math.random()*3|0]:"Не совсем")}</h3>${a?`<div class="row" style="flex-wrap:nowrap">${opt.nosay?"":au(a)}<span class="a" lang="${opt.nosay?"ru":"fr"}">${ty(a)}</span></div>`:""}${opt.ru?`<p>${ty(opt.ru)}</p>`:""}${w?`<p style="margin-top:8px">${ty(w)}</p>`:""}<div class="row"><button class="btn">Дальше</button>${opt.mine?`<button class="lnk">Мой вариант тоже верный</button>`:""}</div>`;
+  box.append(f);const nb=$(".btn",f);nb.onclick=next;if(opt.mine)$(".lnk",f).onclick=()=>{if(!again){R.ok++;R.bad.pop();q.pop()}if(it.id)delete S.err[it.id];save();next()};
+  if(a&&!opt.nosay&&!opt.quiet)say(a);nb.focus({preventScroll:true});f.scrollIntoView({block:"nearest",behavior:"smooth"})}
+ function head(k,h,ru){box.innerHTML=`<p class="kind">${k}</p>${h||""}${ru?`<p class="ruq">${ty(ru)}</p>`:""}`}
+ const gap=s=>ty(s).replace("___",'<span class="gap">&nbsp;</span>');
+ function choice(it,opts,ans,cb,fr){const d=document.createElement("div");d.className="opts";sh(opts).forEach((t,k)=>{const b=document.createElement("button");b.className="opt";b.dataset.v=t;if(fr&&!/[а-яё]/i.test(t))b.lang="fr";b.innerHTML=`<span>${ty(t)}</span>`;b.onclick=()=>{$$(".opt",d).forEach(e=>{e.disabled=true;if(e.dataset.v==ans){e.classList.add("ok");e.insertAdjacentHTML("beforeend","<u>верно</u>")}});if(t!=ans){b.classList.add("no");b.insertAdjacentHTML("beforeend","<u>твой ответ</u>")}document.onkeydown=null;cb(t==ans)};d.append(b)});box.append(d);
+  document.onkeydown=e=>{const k=+e.key;if(k>0&&k<=opts.length&&!e.metaKey&&!e.ctrlKey)$$(".opt",d)[k-1].click()}}
+ function typed(ph,cb,near){box.insertAdjacentHTML("beforeend",`<form autocomplete="off"><input class="in" lang="fr" aria-label="Твой ответ" placeholder="${ph}" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><div class="acc">${"éèêàâçùûîïôœ'".split("").map(c=>`<button type="button" aria-label="Вставить ${c}">${c}</button>`).join("")}</div><div class="act"><button class="btn">Проверить</button><button type="button" class="btn o" id="dk">Не знаю</button></div></form>`);
+  const f=$(".in",box),fm=$("form",box);$$(".acc button",box).forEach(b=>b.onclick=()=>{const p=f.selectionStart??f.value.length;f.value=f.value.slice(0,p)+b.textContent+f.value.slice(f.selectionEnd??p);f.focus();f.setSelectionRange(p+1,p+1)});
+  let tr=0;const fin=(r,v)=>{f.disabled=true;f.placeholder="";f.classList.add(r=="ok"||r=="acc"?"ok":"no");$(".act",fm).remove();$(".acc",fm).remove();cb(r,v)};
+  fm.onsubmit=e=>{e.preventDefault();if(f.disabled||!f.value.trim()){f.focus();return}const r=near(f.value);if(r=="near"&&!tr){tr=1;let m=$(".hint",box);if(!m){m=document.createElement("p");m.className="hint nt";m.style.marginTop="16px";fm.append(m)}m.textContent="Почти. Проверь одну-две буквы и попробуй ещё раз.";f.focus();return}const m=$(".hint",box);if(m)m.remove();fin(r=="near"?"no":r,f.value)};
+  $("#dk").onclick=()=>{const m=$(".hint",box);if(m)m.remove();fin("no","")};if(matchMedia("(hover:hover)").matches)f.focus({preventScroll:true})}
+ const acOpt=(r,x)=>r=="acc"?{mid:1,h:"Верно, но проверь значки над буквами",...x}:x;
+ const listen=t=>`<div class="row" style="margin:10px 0 0">${au(t,1)}<button class="btn o" data-say="${esc(plain(t))}" data-slow>Медленно</button></div>`;
+ const skipL=(it,a,ru)=>{box.insertAdjacentHTML("beforeend",`<p style="margin-top:18px"><button class="lnk" id="nh">Не слышно, пропустить</button></p>`);$("#nh").onclick=()=>{$$(".opt,form,.opts",box).forEach(e=>e.remove());$("#nh").parentNode.remove();done(it,true,a,"Проверь громкость и беззвучный режим телефона.",{skip:1,mid:1,h:"Пропускаем, в счёт не идёт",ru})}};
+ function show(it){const e=it.e,k=kindOf(e);
+  if(k=="c"){const cy=/[а-яё]/i.test(plain(e.c).replace(/\([^)]*\)/g,""));head(it.kind||(e.c.includes("___")?"Выбери подходящее слово":"Выбери ответ"),`<h2 ${cy?"":'lang="fr"'}>${gap(e.c)}</h2>`,e.ru);const full=e.c.includes("___")?plain(e.c).replace("___",e.o[0]).replace(/' /g,"'").replace(/ \./g,"."):e.o[0],r=/[а-яё]/i.test(full.replace(/\([^)]*\)/g,""))||/^[\d:]+$/.test(full);choice(it,e.o,e.o[0],ok=>done(it,ok,it.say||full,e.w,{nosay:r}),1)}
+  else if(k=="l"){head("Послушай и выбери, что звучит",listen(e.l));choice(it,e.o,e.o[0],ok=>done(it,ok,e.l,e.w),1);skipL(it,e.l);setTimeout(()=>say(e.l),250)}
+  else if(k=="f"){head("Впиши пропущенное",`<h2 lang="fr">${gap(e.f)}</h2>`,e.ru+(e.h?` (${e.h})`:""));const fu=a=>plain(e.f).replace("___",a).replace(/' /g,"'");typed("пропущенное слово",(r,v)=>done(it,r!="no",fu(e.a[0]).replace(/\s*\([^)]*[а-яё][^)]*\)/i,""),e.w,acOpt(r,{})),v=>{const r=check(v,e.a,e.x);if(r!="no"&&r!="near")return r;const z=check(v,e.a.map(fu),e.x);return z=="near"?r:z=="no"?r:z})}
+  else if(k=="b"){const w=e.b.split(" "),T=sh([...w,...(e.x||[])]);head("Собери фразу",`<h2>${ty(e.ru)}</h2>`);box.insertAdjacentHTML("beforeend",`<div class="line" aria-label="Твоя фраза"></div><div class="bank"></div><div class="act"><button class="btn" id="ck" disabled>Проверить</button></div>`);const ln=$(".line",box),bk=$(".bank",box),pick=[];
+   T.forEach((t,j)=>{const b=document.createElement("button");b.className="tok";b.lang="fr";b.textContent=t;b.onclick=()=>{pick.push(j);b.classList.add("gone");b.disabled=true;dr()};bk.append(b)});
+   const dr=()=>{ln.innerHTML="";pick.forEach((j,p)=>{const b=document.createElement("button");b.className="tok";b.lang="fr";b.textContent=T[j];b.onclick=()=>{pick.splice(p,1);const z=bk.children[j];z.classList.remove("gone");z.disabled=false;dr()};ln.append(b)});$("#ck").disabled=!pick.length};
+   $("#ck").onclick=()=>{const ok=pick.map(j=>T[j]).join(" ")==e.b;$$(".tok",box).forEach(b=>b.disabled=true);$("#ck").parentNode.remove();bk.remove();done(it,ok,e.z||e.b+(/[?]$/.test(e.ru)?" ?":"."),e.w||(ok?"":e.x?`Лишнее слово здесь: ${e.x.join(", ")}.`:""))}}
+  else if(k=="d"){head("Диктант: запиши, что слышишь",listen(e.d));typed("фраза по-французски",(r,v)=>{$("#nh")&&$("#nh").parentNode.remove();done(it,r!="no",e.d,"",acOpt(r,{ru:e.ru}))},v=>check(v,[e.d]));skipL(it,e.d,e.ru);setTimeout(()=>say(e.d),250)}
+  else if(k=="t"){head("Переведи на французский",`<h2>${ty(e.t)}</h2>`);const dot=a=>a+(/\?$/.test(e.t)?" ?":/!$/.test(e.t)?" !":".");typed("фраза по-французски",(r,v)=>done(it,r!="no",dot(e.a[0]),e.w,acOpt(r,{mine:r=="no"&&v})),v=>check(v,e.a))}
+  else if(k=="m"){head("Найди пары");const A=e.m;let s=null,left=A.length,miss=0;box.insertAdjacentHTML("beforeend",`<div class="mt"></div>`);const g=$(".mt",box),a=sh(A.keys()),b=sh(A.keys()),el=[];for(let j=0;j<A.length;j++)[[a[j],0],[b[j],1]].forEach(([z,c])=>{const t=document.createElement("button");t.className="tok"+(c?" r":"");if(!c)t.lang="fr";t.textContent=A[z][c].replace(/ \((m|f|m, f)\)$/,"");t.onclick=()=>{if(!c)say(A[z][0]);if(!s||s.c==c){$$(".sel",g).forEach(q=>q.classList.remove("sel"));t.classList.add("sel");s={z,c,t};return}if(s.z==z){[t,s.t].forEach(q=>{q.classList.remove("sel");q.classList.add("hit");q.disabled=true});if(!--left){done(it,true,"","",{h:miss?`Готово, промахов: ${miss}`:"Все пары с первого раза",skip:1})}}else{miss++;const p=[t,s.t];p.forEach(q=>{q.classList.remove("sel");q.classList.add("bad")});setTimeout(()=>p.forEach(q=>q.classList.remove("bad")),500)}s=null};g.append(t)})}
+  else if(k=="s"){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;head("Скажи вслух",`<h2 lang="fr">${ty(e.s[0])}</h2>`,e.s[1]);box.insertAdjacentHTML("beforeend",listen(e.s[0])+`<p id="hr" class="nt" style="margin-top:20px">${SR?"Послушай, нажми «Говорить» и повтори. Речь распознаёт сам браузер, он может попросить доступ к микрофону.":"Послушай и повтори вслух два-три раза, подражая мелодии фразы."}</p><div class="act">${SR?`<button class="btn" id="mic">Говорить</button>`:""}<button class="btn o" id="sd">${SR?"Пропустить":"Сказано"}</button></div>`);
+   $("#sd").onclick=next;if(SR)$("#mic").onclick=()=>{if(TTS)speechSynthesis.cancel();const r=new SR();r.lang="fr-FR";r.maxAlternatives=3;const H=$("#hr"),M=$("#mic");M.disabled=true;M.textContent="Слушаю…";let got=0;r.onresult=v=>{got=1;const tg=norm(plain(e.s[0])).split(" "),best=[...v.results[0]].map(a=>({t:a.transcript,n:tg.filter(w=>norm(a.transcript).split(" ").includes(w)).length})).sort((x,y)=>y.n-x.n)[0],p=best.n/tg.length;H.innerHTML=`Браузер услышал: <b lang="fr"></b>. ${p>=.8?"Отлично, тебя понимают!":p>=.5?"Почти всё понятно. Послушай ещё раз медленно и повтори.":"Пока разобрать трудно. Послушай медленно и попробуй ещё раз."}`;$("b",H).textContent=best.t;$("#sd").textContent="Дальше"};r.onerror=()=>{got=1;H.textContent="Микрофон или распознавание сейчас недоступны. Повтори фразу вслух и иди дальше.";$("#sd").textContent="Дальше"};r.onend=()=>{if(!M.isConnected)return;M.disabled=false;M.textContent="Ещё раз";if(!got)H.textContent="Ничего не слышно. Нажми «Ещё раз» и говори чуть громче."};try{r.start()}catch(x){r.onerror()}}}
+  else if(k=="vb"){const c=conj(e.vb,e.tn,e.i),T=TN.find(t=>t[0]==e.tn);head(`${T[1]}, <span lang="fr">${T[2]}</span>`,`<h2 lang="fr">${c.pn}${c.pn.endsWith("'")?"":" "}<span class="gap">&nbsp;</span></h2>`,`${e.vb[0]}, ${e.vb[1]}`);typed("форма глагола",(r,v)=>done(it,r!="no",c.full,vHint(e.vb,e.tn),acOpt(r,{})),v=>{const p=c.pn+(c.pn.endsWith("'")?"":" ");const r=check(v,[...c.ok,...c.ok.map(z=>p+z)],e.tn=="pc");return r=="near"?"no":r})}}
+ next()}
+function vHint(v,t){const p=v[2].split(" ");return{pr:"",pc:v[4]=="e"?"Этот глагол берёт être, причастие согласуется с тем, о ком речь.":`avoir + причастие ${v[3]}.`,im:v[0]=="être"?"Особый корень ét-.":`Корень от формы nous ${p[3]}, без -ons.`,fu:`Корень будущего ${v[5]}- + -ai, -as, -a, -ons, -ez, -ont.`,co:`Корень будущего ${v[5]}- + окончания imparfait.`,su:v[6]?"Особые формы, их запоминают.":`Корень от формы ils ${p[5]}, без -ent. Формы nous и vous совпадают с imparfait.`}[t]}
+
+/* ---------- тест ---------- */
+function test(){let n=0;const E=[];const exit=()=>go("home");document.body.classList.add("ses");$("header.top").hidden=true;view="ses";main.className="lA2";
+ main.innerHTML=`<div class="sbar"><button class="x" aria-label="Закрыть">×</button><div class="pb"><i style="width:0"></i></div></div><div class="page q"></div>`;$(".x").onclick=exit;const box=$(".q");
+ const step=()=>{if(n>=PT.length||E.length>=3)return end();const p=PT[n];$(".pb i").style.width=n/PT.length*100+"%";box.innerHTML=`<p class="kind">Вопрос ${n+1}. Вопросы становятся труднее, тест закончится сам. Не угадывай: «Не знаю» даёт более точный результат.</p><h2 lang="fr">${ty(p[1]).replace("___",'<span class="gap">&nbsp;</span>')}</h2><div class="opts">${sh(p.slice(2)).map(t=>`<button class="opt" lang="fr">${t}</button>`).join("")}</div><div class="act"><button class="btn o">Не знаю</button></div>`;
+  $$(".opt",box).forEach(b=>b.onclick=()=>{if(b.textContent!=p[2])E.push(n);n++;step()});$(".act .btn",box).onclick=()=>{E.push(n);n++;step()}};
+ const end=()=>{const at=rec(E,n);S.start=at.l;mark();document.body.classList.remove("ses");nav();const x=L[at.l];main.className="l"+x.lv;
+  main.innerHTML=`<div class="page cen">${med(at.l+1,1)}<h1>${E.length?`Начни с урока «${x.t}»`:"База у тебя уже есть"}</h1><p class="lead">${E.length?`Это уровень ${x.lv}. ${at.l>0?"Предыдущие уроки открыты: загляни в них, если захочешь освежить.":"Начинаем с самого начала, это нормально."}`:"Ошибок в тесте нет. Начни с языка аукционных каталогов и разговора."}${at.s!=null?` Отдельно стоит повторить: «${L[at.s].t}».`:""}</p><div class="act"><button class="btn" id="a">Открыть урок</button><button class="btn o" data-go="home">Все уроки</button></div></div>`;$("#a").onclick=()=>go("lesson",at.l);scrollTo(0,0)};
+ step()}
+function rec(E,n){if(!E.length)return{l:22};let f=E[0],s=null;const nx=E.length>1?E[1]:n;if(nx-f>4){s=PT[f][0]-1;if(E.length>1)f=E[1];else return{l:22,s}}return{l:f<2&&s==null?0:PT[f][0]-1,s}}
+
+/* ---------- повторение ---------- */
+const dueW=()=>Object.keys(S.w).filter(k=>S.w[k].d<=Date.now()),dueCount=()=>Object.keys(S.err).length+dueW().length;
+const wAns=f=>{const c=f.replace(/\s*\((m|f|m, f)\)/g,"").replace(/\s*…\s*/g," ");const a=[c,...c.split(", ")];return[...a,...a.map(z=>z.replace(/^(le |la |les |l')/,""))]};
+function wItem(k){const[i,j]=k.split("-").map(Number),x=L[i],w=x.v[j],b=(S.w[k]||{b:0}).b,cl=w[0].replace(/ \((m|f|m, f)\)$/,"");
+ if(b<2){const o=sh(L.flatMap((l,n)=>Math.abs(n-i)<4?l.v:[]).filter(v=>v[1]!=w[1])).slice(0,3).map(v=>v[0]);return{e:{c:`${w[1]}`,o:[w[0],...o]},kind:"Как это по-французски?",word:k,lv:x.lv,say:w[0]}}
+ return{e:{t:w[1],a:wAns(w[0]),w:/^(le |la |les |l')/.test(cl)?"Запоминай сразу с артиклем.":""},word:k,lv:x.lv}}
+function review(){nav();const er=Object.keys(S.err),dw=dueW(),all=Object.keys(S.w),c=er.length+dw.length;main.className="lA1";
+ main.innerHTML=`<div class="page"><h1>Повторение</h1><p class="lead">${!all.length&&!er.length?"Пройди первый урок, и здесь появятся его слова и задания, где была ошибка.":c?`Ждут повторения: ${dw.length} ${pl(dw.length,"слово","слова","слов")} и ${er.length} ${pl(er.length,"задание","задания","заданий")} с ошибками.`:"На сегодня всё повторено. Новые слова придут завтра."}</p><p>Слово возвращается через день, потом через несколько дней, потом через недели. Ошибёшься – вернётся сразу. Задание с ошибкой уходит отсюда после двух верных ответов.</p><div class="act">${c?`<button class="btn" id="st">Начать, ${Math.min(er.length,8)+Math.min(dw.length,12)} ${pl(Math.min(er.length,8)+Math.min(dw.length,12),"вопрос","вопроса","вопросов")}</button>`:all.length?`<button class="btn o" id="st">Повторить слова всё равно</button>`:`<button class="btn" id="fl">К уроку</button>`}</div>
+ ${all.length?`<h2 class="s">Мои слова, ${all.length}</h2><div class="wc">${all.map(k=>{const[i,j]=k.split("-");return exl([L[i].v[j]])}).join("")}</div>`:""}</div>`;
+ if($("#fl"))$("#fl").onclick=()=>go("lesson",Math.max(0,nextL()));
+ if($("#st"))$("#st").onclick=()=>{const q=sh([...sh(er).slice(0,8).map(id=>{const[i,j]=id.split("-");return{e:L[i].ex[j],id,rev:1,lv:L[i].lv}}),...(c?sh(dw):sh(all)).slice(0,12).map(wItem)]);
+  session(q,{lv:"A1",lvl:1,exit:()=>go("review"),end:r=>{mark();const z=dueCount();finish(r,{lv:"A1",big:`${r.ok}/${r.all}`,h:"Повторено",p:z?`Осталось ещё ${z}.`:"На сегодня всё.",btn:[z?["Ещё порция",()=>go("review")]:["К урокам",()=>go("home")],["К урокам",()=>go("home")]]})}})}}
+
+/* ---------- глаголы ---------- */
+let vSel=0;
+function verbs(){nav();main.className="lB1";main.innerHTML=`<div class="page"><h1>Тренажёр глаголов</h1><p class="lead">28 самых нужных глаголов. Выбери времена и впиши десять форм.</p><div class="chips" role="group" aria-label="Времена">${TN.map(t=>`<button class="chip${S.ten.includes(t[0])?" on":""}" aria-pressed="${S.ten.includes(t[0])}" data-t="${t[0]}">${t[1]}<br><span lang="fr">${t[2]}</span></button>`).join("")}</div><button class="btn" id="vs">Начать, 10 вопросов</button><h2 class="s">Таблица глагола</h2><select class="sel" aria-label="Глагол">${VR.map((v,i)=>`<option value="${i}"${i==vSel?" selected":""}>${v[0]}, ${v[1]}</option>`).join("")}</select><div class="vt"></div></div>`;
+ $$(".chip").forEach(b=>b.onclick=()=>{const t=b.dataset.t,a=S.ten;if(a.includes(t)){if(a.length>1)a.splice(a.indexOf(t),1)}else a.push(t);const on=a.includes(t);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);save()});
+ const dr=()=>{const v=VR[vSel];$(".vt").innerHTML=TN.map(t=>`<section><h3 lang="fr">${t[2]}</h3><small>${t[3]}</small><div lang="fr">${[0,1,2,4,5,6].map(i=>{const c=conj(v,t[0],i);return c.full}).join("<br>")}</div></section>`).join("")};dr();$(".sel").onchange=e=>{vSel=+e.target.value;dr()};
+ $("#vs").onclick=()=>{const q=[];let vs=sh(VR.keys());for(let i=0;i<10;i++)q.push({e:{vb:VR[vs[i]],tn:S.ten[i%S.ten.length],i:Math.random()*8|0},lv:"B1"});session(sh(q),{lv:"B1",exit:()=>go("verbs"),end:r=>{mark();finish(r,{lv:"B1",big:`${r.ok}/${r.all}`,h:r.ok>=9?"Très bien !":"Готово",p:r.ok>=9?"Можно добавить ещё одно время.":"Повтори тот же набор завтра: формы запоминаются от частых коротких подходов.",btn:[["Ещё десять",()=>{verbs();$("#vs").click()}],["К глаголам",()=>go("verbs")]]})}})}}
+
+/* ---------- разговор ---------- */
+const SC=[["Кафе в Париже","ты официант парижского кафе, я делаю заказ и прошу счёт"],["Знакомство","мы знакомимся на профессиональной конференции в Париже"],["Антикварный магазин","ты владелец антикварного магазина, я расспрашиваю о старинной броши и торгуюсь"],["Аукцион Друо","ты сотрудник Hôtel Drouot, я прошу показать лот, спрашиваю о клеймах, состоянии и эстимейте"],["Музей","ты сотрудник музея, я спрашиваю о часах работы, билетах и коллекции"],["Телефонный звонок","ты клиент, который звонит в ювелирный магазин с вопросом об оценке кольца"],["Свободная беседа","расспроси меня о моём дне, работе и планах"]];let sc=0;
+function talk(){nav();main.className="lA2";const dn=Object.keys(S.done).map(Number),hi=dn.length?L[Math.max(...dn)].lv:S.start!=null?L[S.start].lv:"A1",er=[...new Set(Object.keys(S.err).map(k=>L[k.split("-")[0]].t))];
+ const mk=()=>`Ты мой репетитор французского. Мой родной язык русский, уровень примерно ${hi}.${dn.length?` Уже изучено: ${dn.map(i=>L[i].t.toLowerCase()).join("; ")}.`:""}${er.length?` Чаще ошибаюсь в темах: ${er.map(t=>t.toLowerCase()).join("; ")}.`:""}\n\nРазыграем сцену: ${SC[sc][1]}.\n\nПравила:\n1. Говори по-французски короткими фразами моего уровня, по одной реплике за раз, и жди моего ответа.\n2. После каждого моего ответа сначала покажи исправленный вариант моей фразы, одной строкой объясни по-русски главную ошибку, потом продолжай сцену.\n3. Если я пишу по-русски, подскажи, как это сказать по-французски, и попроси повторить.\n4. После десяти моих реплик заверши сцену: перечисли по-русски три мои главные ошибки и пять полезных выражений из разговора.\n\nНачинай с первой реплики.`;
+ main.innerHTML=`<div class="page"><h1>Разговор</h1><p class="lead">Живую беседу ведёт Claude или ChatGPT в роли репетитора. Выбери сцену, скопируй задание и вставь его в чат.</p><div class="chips" role="group" aria-label="Сцена">${SC.map((s,i)=>`<button class="chip${i==sc?" on":""}" aria-pressed="${i==sc}">${s[0]}</button>`).join("")}</div><textarea class="ta" aria-label="Задание для репетитора"></textarea><div class="act"><button class="btn" id="cp">Скопировать задание</button><a class="btn o" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть Claude</a><a class="btn o" href="https://chatgpt.com/" target="_blank" rel="noopener">Открыть ChatGPT</a></div><p class="nt" style="margin-top:24px">Уровень, пройденные уроки и темы с ошибками подставляются сами. Чтобы говорить голосом, вставь то же задание в приложение на телефоне и включи голосовой режим.</p></div>`;
+ const ta=$(".ta");ta.value=mk();$$(".chip").forEach((b,i)=>b.onclick=()=>{sc=i;$$(".chip").forEach((c,j)=>{c.classList.toggle("on",i==j);c.setAttribute("aria-pressed",i==j)});ta.value=mk()});$("#cp").onclick=e=>copy(ta.value,ta,e.target)}
+
+/* ---------- запуск ---------- */
+if(location.hash.startsWith("#p=")){let P=null;try{P=JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(3)))))}catch(e){}history.replaceState(null,"",location.pathname+location.search);
+ if(P&&P.done&&P.w&&P.err&&Array.isArray(P.days)){if(!Object.keys(S.done).length&&!S.days.length){S=Object.assign(S,P);save();go("home")}else{nav();main.innerHTML=`<div class="page"><h1>Перенести прогресс?</h1><p class="lead">Здесь уже есть занятия. Прогресс из ссылки заменит их.</p><div class="act"><button class="btn" id="py">Заменить</button><button class="btn o" data-go="home">Оставить как есть</button></div></div>`;$("#py").onclick=()=>{S=Object.assign(S,P);save();go("home")}}}else go("home")}
+else go("home");
+</script></body></html>
