@@ -577,7 +577,7 @@ const rd=s=>s.split(" ").map(w=>/ё/i.test(w)?w.toLowerCase():(w.match(/[аеё�
 const big=()=>document.documentElement.classList.toggle("big",!!S.big);big();
 
 /* ---------- голос: записи лежат рядом с сайтом ---------- */
-const PK={},IDX={},player=new Audio(),CN="english:"+location.pathname.replace(/index\.html$/,"")+":bed29a01";let sayN=0,curB=null;
+const PK={},IDX={},player=new Audio(),CN="english:"+location.pathname.replace(/index\.html$/,"")+":5774a63b";let sayN=0,curB=null;
 for(const g in AUD){let o=0;for(const[k,n]of AUD[g]){IDX[k]=[g,o,n];o+=n}}
 const nap=t=>new Promise(r=>setTimeout(r,t)),hasC="caches"in window&&location.protocol=="https:"||location.hostname=="localhost";
 async function grab(f,n=4){for(let i=0;;i++){try{const c=new AbortController(),t=setTimeout(()=>c.abort(),25000);try{const r=await fetch(f,{signal:c.signal});if(!r.ok)throw r.status;const b=await r.arrayBuffer();return[b,r.headers.get("content-type")||""]}finally{clearTimeout(t)}}catch(e){if(i>=n-1)throw e;await nap(500*2**i)}}}
@@ -599,10 +599,10 @@ const au=(t,lg)=>IDX[keyOf(t)]?`<button class="au${lg?" lg":""}" data-say="${esc
 document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say,"slow"in b.dataset)});
 
 /* ---------- сайт хранит себя в телефоне ---------- */
-let offP=0,offS="";
-function offT(){const e=$("#off");if(!e)return;e.innerHTML=window.EMB?"Этот файл работает без интернета целиком.":!hasC?"":offS=="ok"?"<b>Вся английская речь сохранена на этом устройстве.</b> Уроки звучат даже при плохой связи. Чтобы открыть сайт, интернет нужен.":offS=="bad"?"Сохранить всю речь пока не вышло: связь прерывается. Сайт попробует ещё раз сам.":`Английская речь сохраняется на устройство: ${offP}%.`}
-async function keep(){if(window.EMB||!hasC)return;try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
- try{const c=await caches.open(CN),F=Object.keys(AUD).map(g=>g+".mp3");let n=0,bad=0;
+let offP=0,offS="",swk=0;
+function offT(){const e=$("#off");if(!e)return;e.innerHTML=window.EMB?"Этот файл работает без интернета целиком.":!hasC?"":offS=="ok"?swk?"<b>Сайт сохранён на этом устройстве.</b> Он откроется даже без интернета.":"<b>Вся английская речь сохранена на этом устройстве.</b> Уроки звучат даже при плохой связи. Чтобы открыть сайт, интернет нужен.":offS=="bad"?"Сохранить всю речь пока не вышло: связь прерывается. Сайт попробует ещё раз сам.":`Сайт сохраняется на устройство: ${offP}%.`}
+async function keep(){if(window.EMB||!hasC)return;try{if("serviceWorker"in navigator){const r=await fetch("sw.js");if(r.ok){await navigator.serviceWorker.register("sw.js");swk=1}}}catch(e){}try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}
+ try{const c=await caches.open(CN),F=[...(swk?["./","icon180.png"]:[]),...Object.keys(AUD).map(g=>g+".mp3")];let n=0,bad=0;
   for(const f of F){try{if(!await c.match(f)){const[b,t]=await grab(f,5);await c.put(f,new Response(b,{headers:{"content-type":t||"application/octet-stream"}}))}}catch(e){bad++}offP=Math.round(++n/F.length*100);offT()}
   if(bad){offS="bad";offT();setTimeout(keep,45000)}else{offS="ok";offT();const p=CN.slice(0,CN.lastIndexOf(":")+1);for(const k of await caches.keys())if(k.startsWith(p)&&k!=CN)caches.delete(k)}}catch(e){offS="bad";offT()}}
 
